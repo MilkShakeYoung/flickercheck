@@ -9,6 +9,8 @@ from dataclasses import dataclass
 import numpy as np
 
 FMIN_BIN = 3            # 最低考察 bin（更低的是残余基线）
+                        # preprocess.highpass_detrend 的截止与之对齐（清零 bin < FMIN_BIN）
+FLOOR_GUARD_BINS = 1    # 主峰须距 FMIN_BIN 至少这么多格，否则判无效（见 analyze 内注释）
 MIN_CYCLES = 3.0        # 帧内周期数下限
 MIN_PEAK_RATIO = 50.0   # 周期性显著度下限
 
@@ -58,6 +60,17 @@ def analyze(ac: np.ndarray, fmin_bin: int = FMIN_BIN) -> Spectrum:
     valid, reason = True, "ok"
     if not is_peak:
         valid, reason = False, f"主峰落在边界 bin={k} 且非局部极大（单调衰减谱=空间包络残差）"
+    elif k < fmin_bin + FLOOR_GUARD_BINS:
+        # ── 地板守卫 ──
+        # 高通把 bin < fmin_bin 清零后，fmin_bin 那一格的左邻居恒为 0，
+        # 于是 sp[k] >= sp[k-1] 永远成立 —— is_true_peak 在地板上形同虚设，
+        # 任何单调衰减的包络残差都会被认成"局部极大"。
+        # 实测：WP1 的 Housing/Roppongi/Roppongi2/WuDong 四组主峰全部卡在 bin 3，
+        # 解出的 t_row 9.38–9.92 μs 看似四组交叉验证一致，实则是同一个伪值
+        # （bin3 → 3024/3=1008 行 → t_row=0.01/1008=9.92 μs）。
+        # 故要求主峰距地板至少 FLOOR_GUARD_BINS 格，否则直接判无效。
+        valid, reason = False, (f"主峰 bin={k} 距地板 fmin_bin={fmin_bin} 不足 "
+                                f"{FLOOR_GUARD_BINS} 格 —— 疑为高通残差，非真周期分量")
     elif kb < MIN_CYCLES:
         valid, reason = False, f"帧内周期数 {kb:.2f} < {MIN_CYCLES}"
     elif ratio < MIN_PEAK_RATIO:

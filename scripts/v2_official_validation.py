@@ -136,6 +136,9 @@ def run_group(name, paths):
         "shift_std_raw": g(ph.shift_std_raw_rows) if ph else None,
         "f_hz": g(res.f_hz), "mod": g(res.mod_percent),
         "n_valid": res.n_valid, "note": res.note,
+        "consistent": bool(res.consistent),
+        "f_spread_pct": g(res.f_spread_percent), "f_mad_pct": g(res.f_mad_percent),
+        "f_resolution_pct": g(res.f_resolution_percent),
         "roi_bbox": [int(v) for v in res.roi_bbox] if res.roi_bbox else None,
         "roi_raw_rows": res.per_frame_pre[0].raw_rows if res.per_frame_pre else None,
     }

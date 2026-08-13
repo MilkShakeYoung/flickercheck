@@ -11,6 +11,8 @@
 3. **频域高通去趋势** —— order-3 多项式压不平镜头渐晕弧（幅度可达真信号几十倍），
    残差必落最低几个 bin，而 100–200 Hz 恰在那里 —— 这是"126 Hz / 46% PWM"
    这类假信号的来源（手电筒组，已被相位判别器判死）。
+   截止与 spectrum.FMIN_BIN 严格对齐，且 spectrum 侧另加地板守卫，
+   否则清零边界那一格会被误认成局部极大（见 spectrum.FLOOR_GUARD_BINS）。
 """
 from dataclasses import dataclass
 
@@ -19,7 +21,12 @@ import numpy as np
 SAT_RAW = 3550          # 绿通道饱和判据（已减黑电平；白电平4095-黑电平528=3567）
 BRIGHT_PCTL = 85        # 亮区阈值百分位
 ROI_FRAC = 0.5          # 【仅列方向】的 ROI 占画幅比例；行方向恒为全高（见 extract_roi）
-MIN_CYCLES_IN_ROI = 1.5 # 高通截止：保留 ROI 内至少这么多周期的成分
+# 高通截止与 spectrum.FMIN_BIN 对齐：清零 bin < FMIN_BIN。
+# 二者不对齐会留下"没被清掉、也不可搜索"的夹缝（原为 bin 2–3），
+# 渐晕包络残差正落在那里，把主峰顶到地板上。见 spectrum.FLOOR_GUARD_BINS。
+from .spectrum import FMIN_BIN as _FMIN_BIN
+
+MIN_CYCLES_IN_ROI = float(_FMIN_BIN)   # = 3.0，与 FMIN_BIN 对齐
 
 
 @dataclass
@@ -88,8 +95,7 @@ def highpass_detrend(s: np.ndarray, min_cycles: float = MIN_CYCLES_IN_ROI) -> np
     """
     n = len(s)
     F = np.fft.rfft(s - np.nanmean(s))
-    cutoff = int(np.floor(min_cycles))
-    F[: cutoff + 1] = 0.0
+    F[: int(np.floor(min_cycles))] = 0.0     # 清零 bin 0 .. min_cycles-1
     return np.fft.irfft(F, n=n)
 
 
