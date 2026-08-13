@@ -44,7 +44,8 @@ T_ROW_US_TENTATIVE = 14.36   # 暂定值，待 E1 复核。见 WP1 报告：其�
 
 # 组级一致性门（见 analyze_group 内注释）
 MIN_VALID_FRAMES = 3         # 有效帧下限
-MAX_F_SPREAD_PCT = 10.0      # 帧间 f 离散上限 (max-min)/median
+MAX_F_MAD_PCT = 10.0         # 帧间 f 稳健离散 MAD/median 的基准上限；
+                             # 实际阈值 = max(此值, 1 个 FFT bin 的频率分辨率)
 
 
 @dataclass
@@ -60,8 +61,8 @@ class GroupResult:
     mod_percent: float = np.nan
     n_valid: int = 0
     consistent: bool = False          # 是否通过组级一致性门
-    f_spread_percent: float = np.nan  # 帧间 f 离散 (max-min)/median —— 判决用
-    f_mad_percent: float = np.nan     # 稳健离散 MAD/median —— 仅诊断
+    f_spread_percent: float = np.nan  # (max-min)/median —— 仅诊断（对离群极敏感）
+    f_mad_percent: float = np.nan     # 稳健离散 MAD/median —— **判决量**
     f_resolution_percent: float = np.nan  # 1 个 FFT bin 的相对频率间隔 = 1/cyc
     note: str = ""
     per_frame_pre: list = field(default_factory=list)  # 诊断用，始终填充
@@ -151,29 +152,34 @@ def analyze_group(name, loaded, t_row_us: float = T_ROW_US_TENTATIVE,
     # 相位门解决"是不是真频闪"，但不保证"这个组的读数能代表这盏灯"。
     # 实测反例：BACCHUS 逐帧 f* = [69, 513, 69, 125, 121] Hz，只有 513 那帧
     # 过了单帧质量门，组中位数就报成 513.5 Hz —— 由单帧决定的组值会直接进 UI。
-    # 故要求：有效帧 ≥ MIN_VALID_FRAMES，且帧间 f 离散 ≤ MAX_F_SPREAD_PCT。
+    # 故要求：有效帧 ≥ MIN_VALID_FRAMES，且帧间 f 稳健离散 ≤ max(MAX_F_MAD_PCT, 频率分辨率)。
     fs = np.array([m.f_hz for m in good], dtype=float)
     f_med = float(np.median(fs))
-    spread = float((fs.max() - fs.min()) / f_med * 100) if f_med > 0 else float("inf")
-    res.f_spread_percent = spread
-    res.f_mad_percent = (float(np.median(np.abs(fs - f_med)) / f_med * 100)
-                         if f_med > 0 else float("nan"))
+    res.f_spread_percent = (float((fs.max() - fs.min()) / f_med * 100)
+                            if f_med > 0 else float("inf"))          # 仅诊断
+    mad = float(np.median(np.abs(fs - f_med)) / f_med * 100) if f_med > 0 else float("inf")
+    res.f_mad_percent = mad                                          # ← 判决量
+
+    # 频率分辨率：1 个 FFT bin 的相对间隔 = 1/cyc。
+    # ROI 内只有 ~7 个周期时它就有 ~14%，任何一致性阈值都不该紧于它。
     cyc = float(np.median([m.cycles_in_frame for m in good]))
     res.f_resolution_percent = 100.0 / cyc if cyc > 0 else float("nan")
-    # ⚠ 注意二者的相互作用（实测发现，交决策）：ROI 内只有 ~7 个周期时，
-    #   1 个 FFT bin 就等于 ~14% 的频率间隔，亚 bin 插值抖动 ±0.4 bin 即可造成
-    #   (max-min)/median ≈ 12%。3b/Warm 因此被本门拦下（peak_bin 6.97–7.82，
-    #   MAD/median 仅 3.2%）——它是已确认的真 PWM 组，属误拦。
-    #   max-min 对单帧离群极敏感；若改用 MAD 或令阈值随 f_resolution 放宽可避免。
+    limit = max(MAX_F_MAD_PCT, res.f_resolution_percent)
 
+    # ── 度量与阈值的两处修正（实测驱动）──
+    # ① 度量用 MAD/median 而非 (max-min)/median：后者对单帧离群极敏感，
+    #    n=10 时一帧离群即可否决整组。
+    # ② 阈值取 max(基准, 频率分辨率)：绝对阈值 10% 紧于测量自身分辨率 13.9%，
+    #    逻辑不自洽。3b/Warm 曾因此被误拦——peak_bin 6.97–7.82 是 ±0.4 bin 的
+    #    亚 bin 插值抖动，(max-min) 达 11.7%，而 MAD/median 仅 3.2%，组内实为自洽。
     if len(good) < MIN_VALID_FRAMES:
         res.consistent = False
         res.note = (f"相位门放行，但有效帧仅 {len(good)}/{len(res.measurements)} "
                     f"< {MIN_VALID_FRAMES} —— 组值由个别帧决定，不输出")
         return res
-    if spread > MAX_F_SPREAD_PCT:
+    if mad > limit:
         res.consistent = False
-        res.note = (f"相位门放行，但帧间 f 离散 {spread:.0f}% > {MAX_F_SPREAD_PCT}% "
+        res.note = (f"相位门放行，但帧间 f 稳健离散 MAD/median={mad:.1f}% > {limit:.1f}% "
                     f"（{fs.min():.0f}–{fs.max():.0f} Hz）—— 读数不自洽，不输出")
         return res
 
@@ -181,7 +187,7 @@ def analyze_group(name, loaded, t_row_us: float = T_ROW_US_TENTATIVE,
     res.f_hz = f_med
     res.mod_percent = float(np.median([m.mod_percent for m in good]))
     res.note = (f"读数放行（相位随机 → 时域调制），{len(good)}/{len(res.measurements)} 帧有效，"
-                f"帧间 f 离散 {spread:.1f}%")
+                f"MAD/median {mad:.1f}% ≤ {limit:.1f}%")
     return res
 
 

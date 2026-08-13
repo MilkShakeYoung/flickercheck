@@ -1,6 +1,15 @@
 """官方 v2（改前 / 改后）与重建版 三列对拍全量验证。
 
-    python scripts/v2_official_validation.py <pristine_dir> <out.json>
+    # 1) 从 git 重建"改前"快照（顶层包，避免与仓库的 analysis 包冲突）
+    SNAP=/tmp/v2_pristine && mkdir -p $SNAP/flicker_core_v2_pristine
+    for f in __init__ preprocess spectrum phase measure; do
+        git show 74d23da:analysis/flicker_core_v2/$f.py > $SNAP/flicker_core_v2_pristine/$f.py
+    done
+    # 2) 跑对拍
+    python scripts/v2_official_validation.py $SNAP results/figures/v2_recompute/official_validation.json
+
+提交 74d23da = "Add analysis/flicker_core_v2"，即 tar 原样、未做任何修复的状态。
+（该提交在 2026-08-13 的历史重写中由 abcb7c7 改号，内容未变。）
 
 三列：
   A  重建版      scripts/v2/（本轮早先据 A1/A2 描述重建）—— 读 full.json
