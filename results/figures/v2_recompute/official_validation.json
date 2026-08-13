@@ -1,0 +1,6489 @@
+{
+  "t_row_us_tentative": 14.36,
+  "groups": [
+    {
+      "group": "01_mains_calib/BACCHUS",
+      "n_files": 5,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "LED_BACCHUS_IMG_3064",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 107.16603938142629,
+          "cyc": 3.0,
+          "peak_ratio": 33.945667260032664,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=107% 超物理上限 100% —— 非时域纹波，读数无效; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）; 画面过暗（DC=6.6 DN），请对准更亮的均匀发光面"
+        },
+        {
+          "name": "LED_BACCHUS_IMG_3065",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 506.17854618838487,
+          "mod": 45.157017268879855,
+          "cyc": 10.990310571976993,
+          "peak_ratio": 49.64111547556018,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "周期性不足 peak_ratio=50 < 50.0; 画面过暗（DC=3.1 DN），请对准更亮的均匀发光面"
+        },
+        {
+          "name": "LED_BACCHUS_IMG_3066",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 106.2793039807979,
+          "cyc": 3.0,
+          "peak_ratio": 44.35878369126564,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=106% 超物理上限 100% —— 非时域纹波，读数无效; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）; 画面过暗（DC=6.3 DN），请对准更亮的均匀发光面"
+        },
+        {
+          "name": "LED_BACCHUS_IMG_3067",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 149.20916619977078,
+          "mod": 36.709435043625604,
+          "cyc": 3.239677163462607,
+          "peak_ratio": 23.074023424561165,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "周期性不足 peak_ratio=23 < 50.0; 画面过暗（DC=10.8 DN），请对准更亮的均匀发光面"
+        },
+        {
+          "name": "LED_BACCHUS_IMG_3068",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 26.63557269175628,
+          "cyc": 3.0,
+          "peak_ratio": 29.353231427538994,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）; 画面过暗（DC=14.7 DN），请对准更亮的均匀发光面"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "temporal",
+        "gate_passed": true,
+        "R_combined": 0.4428430387055793,
+        "R_lo": 0.45623124561296274,
+        "R_hi": 0.7740800992145451,
+        "harmonic_bins": [
+          5,
+          10,
+          15,
+          20
+        ],
+        "control_R": 0.20319128570276324,
+        "reg_ok": true,
+        "low_power": false,
+        "shift_std_raw": 473.41121811283506,
+        "f_hz": 513.4712122452956,
+        "mod": 100.65917090901021,
+        "n_valid": 1,
+        "note": "读数放行（相位随机 → 时域调制），1/5 帧有效",
+        "roi_bbox": [
+          0,
+          1512,
+          454,
+          1462
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "LED_BACCHUS_IMG_3064",
+          "cyc": 3.0,
+          "peak_ratio": 98.25531882399956,
+          "f_hz": 69.08520139717912,
+          "mod": 100.0118788273536,
+          "mod_raw": 100.0,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "1 分位为负（-0.4 DN），已夹至 0 —— 暗相位触及 0 DN，符合深度 PWM 预期；若同时 h/med 低则应怀疑黑电平标定; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）; 画面过暗（DC=4.6 DN），请对准更亮的均匀发光面"
+        },
+        {
+          "name": "LED_BACCHUS_IMG_3065",
+          "cyc": 22.297302542115553,
+          "peak_ratio": 56.29273652980347,
+          "f_hz": 513.4712122452956,
+          "mod": 100.65917090901021,
+          "mod_raw": 100.0,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "LED_BACCHUS_IMG_3066",
+          "cyc": 3.0,
+          "peak_ratio": 117.61572157297773,
+          "f_hz": 69.08520139717912,
+          "mod": 100.0118788273536,
+          "mod_raw": 100.0,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "1 分位为负（-0.5 DN），已夹至 0 —— 暗相位触及 0 DN，符合深度 PWM 预期；若同时 h/med 低则应怀疑黑电平标定; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）; 画面过暗（DC=4.4 DN），请对准更亮的均匀发光面"
+        },
+        {
+          "name": "LED_BACCHUS_IMG_3067",
+          "cyc": 5.425611542692457,
+          "peak_ratio": 30.600655750255633,
+          "f_hz": 124.94315537658937,
+          "mod": 100.03886068599643,
+          "mod_raw": 100.0,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "1 分位为负（-0.5 DN），已夹至 0 —— 暗相位触及 0 DN，符合深度 PWM 预期；若同时 h/med 低则应怀疑黑电平标定; 周期性不足 peak_ratio=31 < 50.0; 画面过暗（DC=7.0 DN），请对准更亮的均匀发光面"
+        },
+        {
+          "name": "LED_BACCHUS_IMG_3068",
+          "cyc": 5.260338031355328,
+          "peak_ratio": 41.6338620889804,
+          "f_hz": 121.13717077114119,
+          "mod": 100.03652862194716,
+          "mod_raw": 100.0,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "1 分位为负（-0.4 DN），已夹至 0 —— 暗相位触及 0 DN，符合深度 PWM 预期；若同时 h/med 低则应怀疑黑电平标定; 周期性不足 peak_ratio=42 < 50.0; 画面过暗（DC=10.5 DN），请对准更亮的均匀发光面"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 5,
+        "R_observed": 0.9265961492183535,
+        "R_predicted": 0.4100168557129376,
+        "shift_std_raw": 304.6771405931203,
+        "reason": "⚠ 帧间位移 std=304.7 原始行，高 bin 判据可靠性下降"
+      }
+    },
+    {
+      "group": "01_mains_calib/Housing",
+      "n_files": 5,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "LED_Housing_IMG_3103",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 83.49540779578668,
+          "cyc": 3.0,
+          "peak_ratio": 164.28899762477843,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "LED_Housing_IMG_3104",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 94.35434723074225,
+          "cyc": 3.0,
+          "peak_ratio": 154.15775994771747,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "LED_Housing_IMG_3105",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 96.55404851393615,
+          "cyc": 3.0,
+          "peak_ratio": 128.49168395656974,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "LED_Housing_IMG_3106",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 120.78100492920412,
+          "mod": 97.54605791789884,
+          "cyc": 2.622435828944457,
+          "peak_ratio": 206.18930046730105,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "帧内周期数 2.62 < 3.0"
+        },
+        {
+          "name": "LED_Housing_IMG_3107",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 117.60204260512268,
+          "mod": 85.27870266657126,
+          "cyc": 2.553413181696057,
+          "peak_ratio": 203.4308887362029,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "帧内周期数 2.55 < 3.0"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "spatial",
+        "gate_passed": false,
+        "R_combined": 0.8395122855323766,
+        "R_lo": 0.45623124561296274,
+        "R_hi": 0.7740800992145451,
+        "harmonic_bins": [
+          3,
+          6,
+          9,
+          12
+        ],
+        "control_R": 0.9271548440549389,
+        "reg_ok": true,
+        "low_power": false,
+        "shift_std_raw": 9.642627118499052,
+        "f_hz": null,
+        "mod": null,
+        "n_valid": 0,
+        "note": "固定空间图样，非真频闪 —— 读数不产生",
+        "roi_bbox": [
+          0,
+          1512,
+          303,
+          1311
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "LED_Housing_IMG_3103",
+          "cyc": 3.1675214023840836,
+          "peak_ratio": 263.18037331307477,
+          "f_hz": 72.94295133785988,
+          "mod": 100.01324263236519,
+          "mod_raw": 100.0,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "LED_Housing_IMG_3104",
+          "cyc": 3.165724429520669,
+          "peak_ratio": 254.707256003832,
+          "f_hz": 72.90156992713513,
+          "mod": 100.01322760982822,
+          "mod_raw": 100.0,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "LED_Housing_IMG_3105",
+          "cyc": 2.7547473165118377,
+          "peak_ratio": 582.3298737860976,
+          "f_hz": 63.43742438651969,
+          "mod": 100.01001587591053,
+          "mod_raw": 100.0,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "1 分位为负（-0.3 DN），已夹至 0 —— 暗相位触及 0 DN，符合深度 PWM 预期；若同时 h/med 低则应怀疑黑电平标定; 帧内周期数 2.75 < 3.0; 画面过暗（DC=14.4 DN），请对准更亮的均匀发光面"
+        },
+        {
+          "name": "LED_Housing_IMG_3106",
+          "cyc": 2.8361770667206043,
+          "peak_ratio": 402.55004565309076,
+          "f_hz": 65.31262128415122,
+          "mod": 100.01061680661266,
+          "mod_raw": 100.0,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "1 分位为负（-0.4 DN），已夹至 0 —— 暗相位触及 0 DN，符合深度 PWM 预期；若同时 h/med 低则应怀疑黑电平标定; 帧内周期数 2.84 < 3.0; 画面过暗（DC=16.8 DN），请对准更亮的均匀发光面"
+        },
+        {
+          "name": "LED_Housing_IMG_3107",
+          "cyc": 2.793943328171961,
+          "peak_ratio": 395.12858895475875,
+          "f_hz": 64.34004583968827,
+          "mod": 100.0103029467693,
+          "mod_raw": 100.0,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "1 分位为负（-0.3 DN），已夹至 0 —— 暗相位触及 0 DN，符合深度 PWM 预期；若同时 h/med 低则应怀疑黑电平标定; 帧内周期数 2.79 < 3.0; 画面过暗（DC=18.6 DN），请对准更亮的均匀发光面"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 3,
+        "R_observed": 0.8200303403353815,
+        "R_predicted": 0.9538969771519242,
+        "shift_std_raw": 48.950587330490734,
+        "reason": "⚠ 帧间位移 std=49.0 原始行，高 bin 判据可靠性下降"
+      }
+    },
+    {
+      "group": "01_mains_calib/Moon",
+      "n_files": 5,
+      "config_fail": [
+        {
+          "file": "LED_Moon_IMG_3115.DNG",
+          "reason": "镜头不符: 'iPhone 16 Pro back camera 15.66mm f/2.8'（要求主摄 6.765mm f/1.78）"
+        },
+        {
+          "file": "LED_Moon_IMG_3116.DNG",
+          "reason": "镜头不符: 'iPhone 16 Pro back camera 15.66mm f/2.8'（要求主摄 6.765mm f/1.78）"
+        },
+        {
+          "file": "LED_Moon_IMG_3117.DNG",
+          "reason": "镜头不符: 'iPhone 16 Pro back camera 15.66mm f/2.8'（要求主摄 6.765mm f/1.78）"
+        },
+        {
+          "file": "LED_Moon_IMG_3118.DNG",
+          "reason": "镜头不符: 'iPhone 16 Pro back camera 15.66mm f/2.8'（要求主摄 6.765mm f/1.78）"
+        },
+        {
+          "file": "LED_Moon_IMG_3119.DNG",
+          "reason": "镜头不符: 'iPhone 16 Pro back camera 15.66mm f/2.8'（要求主摄 6.765mm f/1.78）"
+        }
+      ],
+      "B_pristine": [],
+      "status": "config_rejected"
+    },
+    {
+      "group": "01_mains_calib/Roppongi",
+      "n_files": 5,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "LED_Roppongi_IMG_3090",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 124.29975744464828,
+          "mod": 65.43813825678065,
+          "cyc": 2.6988361095605855,
+          "peak_ratio": 71.13444112615089,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "帧内周期数 2.70 < 3.0"
+        },
+        {
+          "name": "LED_Roppongi_IMG_3091",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 55.37225549265266,
+          "cyc": 3.0,
+          "peak_ratio": 70.22682261674501,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "LED_Roppongi_IMG_3092",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 214.15757635684727,
+          "mod": 47.630498290786704,
+          "cyc": 4.6498578282843015,
+          "peak_ratio": 67.35656109383251,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        },
+        {
+          "name": "LED_Roppongi_IMG_3093",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 225.3114309480219,
+          "mod": 47.6371992246221,
+          "cyc": 4.892033888401355,
+          "peak_ratio": 65.68100543966584,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        },
+        {
+          "name": "LED_Roppongi_IMG_3094",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 227.54901304925738,
+          "mod": 68.53272094087355,
+          "cyc": 4.940616987009652,
+          "peak_ratio": 81.37038797042372,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "inconclusive",
+        "gate_passed": false,
+        "R_combined": 0.757291616332218,
+        "R_lo": 0.45623124561296274,
+        "R_hi": 0.7740800992145451,
+        "harmonic_bins": [
+          3,
+          6,
+          9,
+          12
+        ],
+        "control_R": 0.9221128721969363,
+        "reg_ok": true,
+        "low_power": false,
+        "shift_std_raw": 24.41755271141272,
+        "f_hz": null,
+        "mod": null,
+        "n_valid": 0,
+        "note": "相位判别不确定，不得下频闪结论（R̄(bin 3+6+9+12)=0.757 落在 [0.46, 0.77] 灰区（n=5，功效不足））",
+        "roi_bbox": [
+          0,
+          1512,
+          600,
+          1608
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "LED_Roppongi_IMG_3090",
+          "cyc": 3.0,
+          "peak_ratio": 157.25675774436664,
+          "f_hz": 69.08520139717912,
+          "mod": 99.19108851266814,
+          "mod_raw": 99.17930717399845,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "LED_Roppongi_IMG_3091",
+          "cyc": 2.949185733030884,
+          "peak_ratio": 176.71199228755717,
+          "f_hz": 67.91503010804199,
+          "mod": 99.05326972340029,
+          "mod_raw": 99.04189991727318,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "帧内周期数 2.95 < 3.0"
+        },
+        {
+          "name": "LED_Roppongi_IMG_3092",
+          "cyc": 2.8957056389690736,
+          "peak_ratio": 137.39558325184973,
+          "f_hz": 66.68346908504189,
+          "mod": 98.9009532326846,
+          "mod_raw": 98.89000888621187,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "帧内周期数 2.90 < 3.0"
+        },
+        {
+          "name": "LED_Roppongi_IMG_3093",
+          "cyc": 2.9440085711895767,
+          "peak_ratio": 121.3430393389089,
+          "f_hz": 67.79580835188449,
+          "mod": 98.903722851135,
+          "mod_raw": 98.89241003245024,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "帧内周期数 2.94 < 3.0"
+        },
+        {
+          "name": "LED_Roppongi_IMG_3094",
+          "cyc": 4.291575748372036,
+          "peak_ratio": 113.31570039090185,
+          "f_hz": 98.8281249625106,
+          "mod": 98.99394086706987,
+          "mod_raw": 98.96988032210984,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 3,
+        "R_observed": 0.9596609084869078,
+        "R_predicted": 0.958202490714817,
+        "shift_std_raw": 46.81196428264894,
+        "reason": "⚠ 帧间位移 std=46.8 原始行，高 bin 判据可靠性下降"
+      }
+    },
+    {
+      "group": "01_mains_calib/Roppongi2",
+      "n_files": 5,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "LED_Roppongi2_IMG_3095",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 215.56567863923098,
+          "mod": 100.0767446768214,
+          "cyc": 4.680430995632147,
+          "peak_ratio": 55.56782207554422,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        },
+        {
+          "name": "LED_Roppongi2_IMG_3096",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 226.18893659231634,
+          "mod": 100.18749584675602,
+          "cyc": 4.91108657175208,
+          "peak_ratio": 73.1703893141732,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=100% 超物理上限 100% —— 非时域纹波，读数无效"
+        },
+        {
+          "name": "LED_Roppongi2_IMG_3097",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 99.87294469382253,
+          "cyc": 3.0,
+          "peak_ratio": 51.83898196925135,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "LED_Roppongi2_IMG_3098",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 99.8350667489099,
+          "cyc": 3.0,
+          "peak_ratio": 85.54050936010047,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "LED_Roppongi2_IMG_3099",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 118.23758228562085,
+          "mod": 99.80291807083348,
+          "cyc": 2.567212222611731,
+          "peak_ratio": 102.39972900954042,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "帧内周期数 2.57 < 3.0"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "temporal",
+        "gate_passed": true,
+        "R_combined": 0.45075187206670786,
+        "R_lo": 0.45623124561296274,
+        "R_hi": 0.7740800992145451,
+        "harmonic_bins": [
+          9,
+          18,
+          27,
+          36
+        ],
+        "control_R": 0.5973228656917348,
+        "reg_ok": true,
+        "low_power": false,
+        "shift_std_raw": 20.01934025477993,
+        "f_hz": 220.65032096317162,
+        "mod": 100.08587310914703,
+        "n_valid": 2,
+        "note": "读数放行（相位随机 → 时域调制），2/5 帧有效",
+        "roi_bbox": [
+          0,
+          1512,
+          610,
+          1618
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "LED_Roppongi2_IMG_3095",
+          "cyc": 9.400900610028906,
+          "peak_ratio": 68.99820692985747,
+          "f_hz": 216.487703986237,
+          "mod": 100.0458558454709,
+          "mod_raw": 99.92920684773155,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "LED_Roppongi2_IMG_3096",
+          "cyc": 9.762420897391456,
+          "peak_ratio": 78.00823453303089,
+          "f_hz": 224.81293794010628,
+          "mod": 100.12589037282315,
+          "mod_raw": 100.0,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "LED_Roppongi2_IMG_3097",
+          "cyc": 2.9721501373476067,
+          "peak_ratio": 101.49069863297166,
+          "f_hz": 68.44386360710433,
+          "mod": 99.8483509794541,
+          "mod_raw": 99.83671073380572,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "帧内周期数 2.97 < 3.0"
+        },
+        {
+          "name": "LED_Roppongi2_IMG_3098",
+          "cyc": 2.838396491491798,
+          "peak_ratio": 179.67563427827062,
+          "f_hz": 65.36373108658582,
+          "mod": 99.81190706777161,
+          "mod_raw": 99.80129476643077,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "帧内周期数 2.84 < 3.0"
+        },
+        {
+          "name": "LED_Roppongi2_IMG_3099",
+          "cyc": 2.8446554114457183,
+          "peak_ratio": 219.36895420381586,
+          "f_hz": 65.50786400176763,
+          "mod": 99.79115569284016,
+          "mod_raw": 99.78049875532734,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "帧内周期数 2.84 < 3.0"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "temporal",
+        "gate_bin": 9,
+        "R_observed": 0.12301956324723347,
+        "R_predicted": 0.9546954845850367,
+        "shift_std_raw": 16.218507946170632,
+        "reason": "⚠ 帧间位移 std=16.2 原始行，高 bin 判据可靠性下降"
+      }
+    },
+    {
+      "group": "01_mains_calib/Wine",
+      "n_files": 5,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "LED_Wine_IMG_3080",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 48.66076505161838,
+          "cyc": 3.0,
+          "peak_ratio": 745.0460790668396,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "LED_Wine_IMG_3081",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 56.90595253842314,
+          "cyc": 3.0,
+          "peak_ratio": 954.7890903615554,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "LED_Wine_IMG_3082",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 51.46784828170017,
+          "cyc": 3.0,
+          "peak_ratio": 890.7484900001373,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "LED_Wine_IMG_3083",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 51.53605875602008,
+          "cyc": 3.0,
+          "peak_ratio": 928.0575286942509,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "LED_Wine_IMG_3084",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 52.63948861176096,
+          "cyc": 3.0,
+          "peak_ratio": 786.981091524315,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "spatial",
+        "gate_passed": false,
+        "R_combined": 0.9356487862100972,
+        "R_lo": 0.45623124561296274,
+        "R_hi": 0.7740800992145451,
+        "harmonic_bins": [
+          4,
+          8,
+          12,
+          16
+        ],
+        "control_R": 0.7226688371926422,
+        "reg_ok": true,
+        "low_power": false,
+        "shift_std_raw": 12.060671932826029,
+        "f_hz": null,
+        "mod": null,
+        "n_valid": 0,
+        "note": "固定空间图样，非真频闪 —— 读数不产生",
+        "roi_bbox": [
+          0,
+          1512,
+          515,
+          1523
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "LED_Wine_IMG_3080",
+          "cyc": 4.250210851841894,
+          "peak_ratio": 1343.4618778935426,
+          "f_hz": 97.87555755999115,
+          "mod": 98.94836967735556,
+          "mod_raw": 98.9247815489397,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "LED_Wine_IMG_3081",
+          "cyc": 4.28064737276184,
+          "peak_ratio": 1644.838889793623,
+          "f_hz": 98.57646195251914,
+          "mod": 99.71054951449874,
+          "mod_raw": 99.68643805726015,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "LED_Wine_IMG_3082",
+          "cyc": 4.352751222208932,
+          "peak_ratio": 1539.3214876282077,
+          "f_hz": 100.2368982727072,
+          "mod": 99.53325076546675,
+          "mod_raw": 99.5083645846271,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "LED_Wine_IMG_3083",
+          "cyc": 4.3796167641240045,
+          "peak_ratio": 1388.4379186986255,
+          "f_hz": 100.85556873065627,
+          "mod": 99.4982886857076,
+          "mod_raw": 99.47310323085097,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "LED_Wine_IMG_3084",
+          "cyc": 4.371037383214627,
+          "peak_ratio": 1288.7039336436987,
+          "f_hz": 100.65799931132712,
+          "mod": 99.53813227588152,
+          "mod_raw": 99.51303534429924,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 4,
+        "R_observed": 0.9858445503880907,
+        "R_predicted": 0.9974282207676051,
+        "shift_std_raw": 8.634813257969162,
+        "reason": "⚠ 帧间位移 std=8.6 原始行，高 bin 判据可靠性下降"
+      }
+    },
+    {
+      "group": "01_mains_calib/WuDong",
+      "n_files": 5,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "LED_WuDong_IMG_3059",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 174.34790680280926,
+          "mod": 85.44407309371074,
+          "cyc": 3.785497543832771,
+          "peak_ratio": 309.8998342541191,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        },
+        {
+          "name": "LED_WuDong_IMG_3060",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 132.36680853018606,
+          "mod": 72.7164685295505,
+          "cyc": 2.87399050418613,
+          "peak_ratio": 753.4612700714569,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "帧内周期数 2.87 < 3.0"
+        },
+        {
+          "name": "LED_WuDong_IMG_3061",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 175.49780256626946,
+          "mod": 84.98726751977715,
+          "cyc": 3.810464448615664,
+          "peak_ratio": 292.51105816377753,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        },
+        {
+          "name": "LED_WuDong_IMG_3062",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 71.57249028812527,
+          "cyc": 3.0,
+          "peak_ratio": 639.3910778097372,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "LED_WuDong_IMG_3063",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 83.05344567716567,
+          "cyc": 3.0,
+          "peak_ratio": 412.08771370264367,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "inconclusive",
+        "gate_passed": false,
+        "R_combined": 0.6107075992750637,
+        "R_lo": 0.45623124561296274,
+        "R_hi": 0.7740800992145451,
+        "harmonic_bins": [
+          3,
+          6,
+          9,
+          12
+        ],
+        "control_R": 0.9708672544714092,
+        "reg_ok": true,
+        "low_power": false,
+        "shift_std_raw": 27.652783904195296,
+        "f_hz": null,
+        "mod": null,
+        "n_valid": 0,
+        "note": "相位判别不确定，不得下频闪结论（R̄(bin 3+6+9+12)=0.611 落在 [0.46, 0.77] 灰区（n=5，功效不足））",
+        "roi_bbox": [
+          0,
+          1512,
+          642,
+          1650
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "LED_WuDong_IMG_3059",
+          "cyc": 3.0,
+          "peak_ratio": 604.9964196882438,
+          "f_hz": 69.08520139717912,
+          "mod": 88.41291343489408,
+          "mod_raw": 88.40241226496471,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "LED_WuDong_IMG_3060",
+          "cyc": 3.0,
+          "peak_ratio": 678.4691399428676,
+          "f_hz": 69.08520139717912,
+          "mod": 95.07309066273689,
+          "mod_raw": 95.06179843582147,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "LED_WuDong_IMG_3061",
+          "cyc": 3.0,
+          "peak_ratio": 871.1273280358325,
+          "f_hz": 69.08520139717912,
+          "mod": 89.13433257398037,
+          "mod_raw": 89.12374571809546,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "LED_WuDong_IMG_3062",
+          "cyc": 3.0,
+          "peak_ratio": 838.3839480199648,
+          "f_hz": 69.08520139717912,
+          "mod": 93.75992850709567,
+          "mod_raw": 93.74879224991822,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "LED_WuDong_IMG_3063",
+          "cyc": 3.0,
+          "peak_ratio": 806.8621034018438,
+          "f_hz": 69.08520139717912,
+          "mod": 90.8211148339225,
+          "mod_raw": 90.81032763188387,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 3,
+        "R_observed": 0.9549422540345618,
+        "R_predicted": 0.9908805326227785,
+        "shift_std_raw": 21.710826792179056,
+        "reason": "⚠ 帧间位移 std=21.7 原始行，高 bin 判据可靠性下降"
+      }
+    },
+    {
+      "group": "03_dyson/2a",
+      "n_files": 10,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "IMG_3148",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 89.97272491613175,
+          "cyc": 3.0,
+          "peak_ratio": 166.70032989018966,
+          "sat": 6.533840388007055,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 6.5% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3149",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 89.94288529844808,
+          "cyc": 3.0,
+          "peak_ratio": 169.0593884073496,
+          "sat": 6.59538506760729,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 6.6% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3150",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 90.01946563582797,
+          "cyc": 3.0,
+          "peak_ratio": 179.01646823496992,
+          "sat": 6.620055429579239,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 6.6% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3151",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 163.79057411465251,
+          "mod": 90.03704749833338,
+          "cyc": 3.556273358161052,
+          "peak_ratio": 141.94891738386318,
+          "sat": 6.266534391534391,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3152",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 90.25679138796963,
+          "cyc": 3.0,
+          "peak_ratio": 174.69125587897176,
+          "sat": 6.451562106324012,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 6.5% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3153",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 89.52175849923044,
+          "cyc": 3.0,
+          "peak_ratio": 197.97785037083014,
+          "sat": 6.904289493575208,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 6.9% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3154",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 89.53140339229356,
+          "cyc": 3.0,
+          "peak_ratio": 192.10900063060998,
+          "sat": 6.860066557487192,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 6.9% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3155",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 89.33762859250494,
+          "cyc": 3.0,
+          "peak_ratio": 160.05051738739354,
+          "sat": 6.676613546653229,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 6.7% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3156",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 89.15418022838561,
+          "cyc": 3.0,
+          "peak_ratio": 151.9644429245876,
+          "sat": 6.6623099857226835,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 6.7% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3157",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 89.60022880571073,
+          "cyc": 3.0,
+          "peak_ratio": 181.44905342504316,
+          "sat": 6.750493407239438,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 6.8% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "spatial",
+        "gate_passed": false,
+        "R_combined": 0.7770855320061939,
+        "R_lo": 0.3401778006909184,
+        "R_hi": 0.7,
+        "harmonic_bins": [
+          4,
+          8,
+          12,
+          16
+        ],
+        "control_R": 0.9809359130636095,
+        "reg_ok": true,
+        "low_power": false,
+        "shift_std_raw": 28.41928587519832,
+        "f_hz": null,
+        "mod": null,
+        "n_valid": 0,
+        "note": "固定空间图样，非真频闪 —— 读数不产生",
+        "roi_bbox": [
+          0,
+          1512,
+          519,
+          1527
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "IMG_3148",
+          "cyc": 3.763219906061866,
+          "peak_ratio": 433.76549146799704,
+          "f_hz": 86.66093503738581,
+          "mod": 96.03969248554291,
+          "mod_raw": 96.02174347326665,
+          "sat": 3.2669201940035273,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3149",
+          "cyc": 3.800835182967251,
+          "peak_ratio": 438.84290751385487,
+          "f_hz": 87.52715469759221,
+          "mod": 96.05588654836606,
+          "mod_raw": 96.03757385726963,
+          "sat": 3.297692533803645,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3150",
+          "cyc": 3.830717376601901,
+          "peak_ratio": 442.0181846469932,
+          "f_hz": 88.21529381940533,
+          "mod": 96.04515654971527,
+          "mod_raw": 96.02655687239053,
+          "sat": 3.3100277147896193,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3151",
+          "cyc": 3.0,
+          "peak_ratio": 461.53622319234574,
+          "f_hz": 69.08520139717912,
+          "mod": 96.06347365273606,
+          "mod_raw": 96.05206379390843,
+          "sat": 3.1332671957671954,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "饱和率 3.1% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3152",
+          "cyc": 3.737498605110498,
+          "peak_ratio": 420.85570833641634,
+          "f_hz": 86.06861461857827,
+          "mod": 96.07672201629086,
+          "mod_raw": 96.05901068581638,
+          "sat": 3.225781053162006,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3153",
+          "cyc": 4.0276480283726475,
+          "peak_ratio": 504.87490047294114,
+          "f_hz": 92.75029173235859,
+          "mod": 95.75223057139831,
+          "mod_raw": 95.73173221788899,
+          "sat": 3.452144746787604,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3154",
+          "cyc": 4.009453835735521,
+          "peak_ratio": 488.14364897644276,
+          "f_hz": 92.33130857816028,
+          "mod": 95.82880578073207,
+          "mod_raw": 95.80847594735955,
+          "sat": 3.430033278743596,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3155",
+          "cyc": 3.9405058842202108,
+          "peak_ratio": 446.27262796872526,
+          "f_hz": 90.74354753937423,
+          "mod": 95.8490983528206,
+          "mod_raw": 95.82945750443032,
+          "sat": 3.3383067733266145,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3156",
+          "cyc": 3.9770237068592875,
+          "peak_ratio": 460.6749831640522,
+          "f_hz": 91.58449458324324,
+          "mod": 95.8371662772582,
+          "mod_raw": 95.81716222054479,
+          "sat": 3.3311549928613418,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3157",
+          "cyc": 3.895924324415224,
+          "peak_ratio": 433.12353396427073,
+          "f_hz": 89.71690552679824,
+          "mod": 95.81694751229684,
+          "mod_raw": 95.79775498320822,
+          "sat": 3.375246703619719,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 4,
+        "R_observed": 0.9704712959609589,
+        "R_predicted": 0.9912810665562672,
+        "shift_std_raw": 15.91979899370592,
+        "reason": "⚠ 帧间位移 std=15.9 原始行，高 bin 判据可靠性下降"
+      }
+    },
+    {
+      "group": "03_dyson/2b/ISO100",
+      "n_files": 3,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "IMG_31582",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 89.2158296190951,
+          "cyc": 3.0,
+          "peak_ratio": 279.02859317757293,
+          "sat": 6.843532165952801,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 6.8% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_31592",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 60.16669532712907,
+          "cyc": 3.0,
+          "peak_ratio": 277.3197142061016,
+          "sat": 6.875813597043756,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 6.9% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_31602",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 48.24149241385498,
+          "cyc": 3.0,
+          "peak_ratio": 295.75353439182055,
+          "sat": 6.841957461997144,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 6.8% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "spatial",
+        "gate_passed": false,
+        "R_combined": 0.9264152294281556,
+        "R_lo": 0.5715323385020084,
+        "R_hi": 0.85,
+        "harmonic_bins": [
+          3,
+          6,
+          9,
+          12
+        ],
+        "control_R": 0.9947071623625106,
+        "reg_ok": true,
+        "low_power": true,
+        "shift_std_raw": 13.084526119460792,
+        "f_hz": null,
+        "mod": null,
+        "n_valid": 0,
+        "note": "固定空间图样，非真频闪 —— 读数不产生",
+        "roi_bbox": [
+          0,
+          1512,
+          436,
+          1444
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "IMG_31582",
+          "cyc": 3.693934811630718,
+          "peak_ratio": 595.778038172975,
+          "f_hz": 85.06541013651969,
+          "mod": 97.02281090397081,
+          "mod_raw": 97.00533966137068,
+          "sat": 3.4217660829764003,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_31592",
+          "cyc": 3.072508399510656,
+          "peak_ratio": 711.218051150325,
+          "f_hz": 70.75495385823938,
+          "mod": 97.01508566638367,
+          "mod_raw": 97.00299906645769,
+          "sat": 3.437906798521878,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_31602",
+          "cyc": 3.075360182402083,
+          "peak_ratio": 887.7450620315982,
+          "f_hz": 70.82062585670448,
+          "mod": 96.84755934787161,
+          "mod_raw": 96.8354712117334,
+          "sat": 3.420978730998572,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 3,
+        "R_observed": 0.9951298988656477,
+        "R_predicted": 1.0,
+        "shift_std_raw": 0.0,
+        "reason": "ok"
+      }
+    },
+    {
+      "group": "03_dyson/2b/ISO200",
+      "n_files": 3,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "IMG_31612",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 32.932622268213905,
+          "cyc": 3.0,
+          "peak_ratio": 252.67939057248822,
+          "sat": 7.242719618711682,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 7.2% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_31622",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 27.52525890261431,
+          "cyc": 3.0,
+          "peak_ratio": 279.66187506585766,
+          "sat": 7.225266649869824,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 7.2% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_31632",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 26.353638316042755,
+          "cyc": 3.0,
+          "peak_ratio": 274.68070081929636,
+          "sat": 7.2562358276643995,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 7.3% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "spatial",
+        "gate_passed": false,
+        "R_combined": 0.9724883295958388,
+        "R_lo": 0.5715323385020084,
+        "R_hi": 0.85,
+        "harmonic_bins": [
+          3,
+          6,
+          9,
+          12
+        ],
+        "control_R": 0.9969693392833712,
+        "reg_ok": true,
+        "low_power": true,
+        "shift_std_raw": 11.24821277883285,
+        "f_hz": null,
+        "mod": null,
+        "n_valid": 0,
+        "note": "固定空间图样，非真频闪 —— 读数不产生",
+        "roi_bbox": [
+          0,
+          1512,
+          464,
+          1472
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "IMG_31612",
+          "cyc": 3.070621232867173,
+          "peak_ratio": 1103.7329381136399,
+          "f_hz": 70.7114954290277,
+          "mod": 93.5743666921823,
+          "mod_raw": 93.56272306928234,
+          "sat": 3.621359809355841,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_31622",
+          "cyc": 2.9871847624731105,
+          "peak_ratio": 1270.8731553977595,
+          "f_hz": 68.7900869753465,
+          "mod": 93.49953669556734,
+          "mod_raw": 93.48852603850595,
+          "sat": 3.612633324934912,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "饱和率 3.6% —— 削顶低估 Mod，请降 ISO/缩快门; 帧内周期数 2.99 < 3.0"
+        },
+        {
+          "name": "IMG_31632",
+          "cyc": 2.9454804590362142,
+          "peak_ratio": 1333.0565717134532,
+          "f_hz": 67.82970357465749,
+          "mod": 93.5581561667211,
+          "mod_raw": 93.54744408250845,
+          "sat": 3.6281179138321997,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "饱和率 3.6% —— 削顶低估 Mod，请降 ISO/缩快门; 帧内周期数 2.95 < 3.0"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 3,
+        "R_observed": 0.9987435269614243,
+        "R_predicted": 1.0,
+        "shift_std_raw": 0.0,
+        "reason": "ok"
+      }
+    },
+    {
+      "group": "03_dyson/2b/ISO300",
+      "n_files": 3,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "IMG_31642",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 81.57940391162862,
+          "cyc": 3.0,
+          "peak_ratio": 219.99768072149206,
+          "sat": 5.7463571848492485,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 5.7% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_31652",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 80.2490351551853,
+          "cyc": 3.0,
+          "peak_ratio": 211.00175282321388,
+          "sat": 5.9771825396825395,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 6.0% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_31662",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 81.48068612694435,
+          "cyc": 3.0,
+          "peak_ratio": 198.28548037791117,
+          "sat": 6.043976232468296,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 6.0% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "spatial",
+        "gate_passed": false,
+        "R_combined": 0.9503669820341089,
+        "R_lo": 0.5715323385020084,
+        "R_hi": 0.85,
+        "harmonic_bins": [
+          4,
+          8,
+          12,
+          16
+        ],
+        "control_R": 0.9966753172416685,
+        "reg_ok": true,
+        "low_power": true,
+        "shift_std_raw": 10.057491209095145,
+        "f_hz": null,
+        "mod": null,
+        "n_valid": 0,
+        "note": "固定空间图样，非真频闪 —— 读数不产生",
+        "roi_bbox": [
+          0,
+          1512,
+          603,
+          1611
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "IMG_31642",
+          "cyc": 3.823843695884046,
+          "peak_ratio": 734.7449811377551,
+          "f_hz": 88.05700394716104,
+          "mod": 92.93869005017777,
+          "mod_raw": 92.92075648570322,
+          "sat": 2.8731785924246243,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_31652",
+          "cyc": 3.7861156106675162,
+          "peak_ratio": 702.1240043783608,
+          "f_hz": 87.18818649198973,
+          "mod": 92.72272411220371,
+          "mod_raw": 92.70518352101836,
+          "sat": 2.9885912698412698,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_31662",
+          "cyc": 3.886075587777435,
+          "peak_ratio": 761.0834085742546,
+          "f_hz": 89.49010487542178,
+          "mod": 92.63524926094311,
+          "mod_raw": 92.6167877286103,
+          "sat": 3.021988116234148,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 4,
+        "R_observed": 0.9964798738759311,
+        "R_predicted": 1.0,
+        "shift_std_raw": 0.0,
+        "reason": "ok"
+      }
+    },
+    {
+      "group": "03_dyson/2b/ISO400",
+      "n_files": 6,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "IMG_31672",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 77.44290679292094,
+          "cyc": 3.0,
+          "peak_ratio": 147.13364255009859,
+          "sat": 6.636721046443268,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 6.6% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_31682",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 78.13223662096388,
+          "cyc": 3.0,
+          "peak_ratio": 168.3946842384321,
+          "sat": 6.507332871420172,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 6.5% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_31692",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 78.02241539076353,
+          "cyc": 3.0,
+          "peak_ratio": 166.69421381470917,
+          "sat": 6.494079113126733,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 6.5% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_31702",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 77.40889578024142,
+          "cyc": 3.0,
+          "peak_ratio": 180.09387355524953,
+          "sat": 6.519668052406148,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 6.5% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_31712",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 77.2769025420159,
+          "cyc": 3.0,
+          "peak_ratio": 157.74850845592564,
+          "sat": 6.512056983287142,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 6.5% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_31722",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 77.2912811175221,
+          "cyc": 3.0,
+          "peak_ratio": 159.04759224694936,
+          "sat": 6.493947887797094,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 6.5% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "spatial",
+        "gate_passed": false,
+        "R_combined": 0.7513501481366162,
+        "R_lo": 0.42170798535098264,
+        "R_hi": 0.7066352194260723,
+        "harmonic_bins": [
+          4,
+          8,
+          12,
+          16
+        ],
+        "control_R": 0.9839024283286959,
+        "reg_ok": true,
+        "low_power": false,
+        "shift_std_raw": 25.319473659171322,
+        "f_hz": null,
+        "mod": null,
+        "n_valid": 0,
+        "note": "固定空间图样，非真频闪 —— 读数不产生",
+        "roi_bbox": [
+          0,
+          1512,
+          506,
+          1514
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "IMG_31672",
+          "cyc": 3.9464220049841803,
+          "peak_ratio": 481.3736142658107,
+          "f_hz": 90.8797863375305,
+          "mod": 90.43858494609256,
+          "mod_raw": 90.41999710388404,
+          "sat": 3.318360523221634,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_31682",
+          "cyc": 3.930825815138711,
+          "peak_ratio": 506.2354994187756,
+          "f_hz": 90.52063103202956,
+          "mod": 90.68830741224919,
+          "mod_raw": 90.66981526779888,
+          "sat": 3.253666435710086,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_31692",
+          "cyc": 3.759254392983923,
+          "peak_ratio": 454.0128033165667,
+          "f_hz": 86.56961561417488,
+          "mod": 90.52888451393075,
+          "mod_raw": 90.51200106178018,
+          "sat": 3.2470395565633665,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_31702",
+          "cyc": 3.9628507840089866,
+          "peak_ratio": 462.95896456863437,
+          "f_hz": 91.25811484007667,
+          "mod": 90.332077283725,
+          "mod_raw": 90.31335644145598,
+          "sat": 3.259834026203074,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_31712",
+          "cyc": 3.537164382968061,
+          "peak_ratio": 392.4266046648901,
+          "f_hz": 81.45523792409244,
+          "mod": 90.21136646767773,
+          "mod_raw": 90.19647130726437,
+          "sat": 3.256028491643571,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_31722",
+          "cyc": 3.0,
+          "peak_ratio": 419.14184975340913,
+          "f_hz": 69.08520139717912,
+          "mod": 90.1630858387794,
+          "mod_raw": 90.15237679358492,
+          "sat": 3.246973943898547,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "饱和率 3.2% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 4,
+        "R_observed": 0.9795344522972521,
+        "R_predicted": 0.984329119155924,
+        "shift_std_raw": 21.374959389175196,
+        "reason": "⚠ 帧间位移 std=21.4 原始行，高 bin 判据可靠性下降"
+      }
+    },
+    {
+      "group": "03_dyson/2b/ISO800",
+      "n_files": 3,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "IMG_31732",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 38.81802409643429,
+          "cyc": 3.0,
+          "peak_ratio": 240.86523196823083,
+          "sat": 7.057035777273872,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 7.1% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_31742",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 30.922246467887433,
+          "cyc": 3.0,
+          "peak_ratio": 273.6427497200732,
+          "sat": 7.009663433274545,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 7.0% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_31752",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 23.6365539167912,
+          "cyc": 3.0,
+          "peak_ratio": 297.7580708774836,
+          "sat": 7.038401780465272,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 7.0% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "spatial",
+        "gate_passed": false,
+        "R_combined": 0.9506468260337221,
+        "R_lo": 0.5715323385020084,
+        "R_hi": 0.85,
+        "harmonic_bins": [
+          3,
+          6,
+          9,
+          12
+        ],
+        "control_R": 0.8624935623922236,
+        "reg_ok": true,
+        "low_power": true,
+        "shift_std_raw": 13.66310322343356,
+        "f_hz": null,
+        "mod": null,
+        "n_valid": 0,
+        "note": "固定空间图样，非真频闪 —— 读数不产生",
+        "roi_bbox": [
+          0,
+          1512,
+          379,
+          1387
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "IMG_31732",
+          "cyc": 3.1500570388095914,
+          "peak_ratio": 999.268717130821,
+          "f_hz": 72.54077497958744,
+          "mod": 87.01734039292282,
+          "mod_raw": 87.00594523026412,
+          "sat": 3.528517888636936,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_31742",
+          "cyc": 3.0401541281886137,
+          "peak_ratio": 1233.8975147467677,
+          "f_hz": 70.00988674145862,
+          "mod": 86.85786849192502,
+          "mod_raw": 86.8472740172065,
+          "sat": 3.5048317166372724,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_31752",
+          "cyc": 2.838206086673129,
+          "peak_ratio": 1459.6634203840083,
+          "f_hz": 65.35934636817092,
+          "mod": 86.26420434034975,
+          "mod_raw": 86.25503370184954,
+          "sat": 3.519200890232636,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "饱和率 3.5% —— 削顶低估 Mod，请降 ISO/缩快门; 帧内周期数 2.84 < 3.0"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 3,
+        "R_observed": 0.9990802990195401,
+        "R_predicted": 1.0,
+        "shift_std_raw": 0.0,
+        "reason": "ok"
+      }
+    },
+    {
+      "group": "03_dyson/3a/0",
+      "n_files": 3,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "0_IMG_3179",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 172.02536595073335,
+          "mod": 100.08484973595813,
+          "cyc": 3.7350697936394264,
+          "peak_ratio": 113.08625609291563,
+          "sat": 3.49964831611657,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=100% 超物理上限 100% —— 非时域纹波，读数无效; 饱和率 3.5% —— 削顶低估 Mod，请降 ISO/缩快门"
+        },
+        {
+          "name": "0_IMG_3180",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 172.84018546809438,
+          "mod": 100.07999661415514,
+          "cyc": 3.752761415742614,
+          "peak_ratio": 147.04911657505582,
+          "sat": 3.5499076173679347,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=100% 超物理上限 100% —— 非时域纹波，读数无效; 饱和率 3.5% —— 削顶低估 Mod，请降 ISO/缩快门"
+        },
+        {
+          "name": "0_IMG_3181",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 173.04669215389364,
+          "mod": 100.06314599536259,
+          "cyc": 3.7572451549868275,
+          "peak_ratio": 122.35964805481281,
+          "sat": 3.511327370454355,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "temporal",
+        "gate_passed": true,
+        "R_combined": 0.1559662955731827,
+        "R_lo": 0.5715323385020084,
+        "R_hi": 0.85,
+        "harmonic_bins": [
+          8,
+          16,
+          24,
+          32
+        ],
+        "control_R": 0.9791920277265591,
+        "reg_ok": true,
+        "low_power": true,
+        "shift_std_raw": 52.36161255359828,
+        "f_hz": 176.5955718332222,
+        "mod": 100.07765385466176,
+        "n_valid": 3,
+        "note": "读数放行（相位随机 → 时域调制），3/3 帧有效",
+        "roi_bbox": [
+          0,
+          1512,
+          428,
+          1436
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "0_IMG_3179",
+          "cyc": 7.505186035335068,
+          "peak_ratio": 167.40205312713283,
+          "f_hz": 172.83242959147316,
+          "mod": 100.07437790085052,
+          "mod_raw": 100.0,
+          "sat": 1.749824158058285,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "0_IMG_3180",
+          "cyc": 7.668599132451813,
+          "peak_ratio": 221.81746442424966,
+          "f_hz": 176.5955718332222,
+          "mod": 100.07765385466176,
+          "mod_raw": 100.0,
+          "sat": 1.7749538086839673,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "0_IMG_3181",
+          "cyc": 7.717535203436462,
+          "peak_ratio": 182.87002997335185,
+          "f_hz": 177.7224912730759,
+          "mod": 100.07864863815321,
+          "mod_raw": 100.0,
+          "sat": 1.7556636852271774,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 8,
+        "R_observed": 0.6960966470803207,
+        "R_predicted": 0.6555728155771231,
+        "shift_std_raw": 52.39168721170267,
+        "reason": "⚠ 帧间位移 std=52.4 原始行，高 bin 判据可靠性下降"
+      }
+    },
+    {
+      "group": "03_dyson/3a/20",
+      "n_files": 3,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "20_IMG_3182",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 178.20597443981976,
+          "mod": 27.596490892186978,
+          "cyc": 3.8692651429491867,
+          "peak_ratio": 173.61540648023154,
+          "sat": 6.282675107079869,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        },
+        {
+          "name": "20_IMG_3183",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 174.84892113628362,
+          "mod": 33.828543628682716,
+          "cyc": 3.7963757273657532,
+          "peak_ratio": 167.6166768139975,
+          "sat": 6.205908289241623,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        },
+        {
+          "name": "20_IMG_3184",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 181.14509592792263,
+          "mod": 29.9989212852611,
+          "cyc": 3.9330802892177523,
+          "peak_ratio": 172.2284153269706,
+          "sat": 6.211682203745696,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "temporal",
+        "gate_passed": true,
+        "R_combined": 0.3832930689282989,
+        "R_lo": 0.5715323385020084,
+        "R_hi": 0.85,
+        "harmonic_bins": [
+          3,
+          6,
+          9,
+          12
+        ],
+        "control_R": 0.5715720557020765,
+        "reg_ok": true,
+        "low_power": true,
+        "shift_std_raw": 137.10783136948055,
+        "f_hz": 72.65746154409942,
+        "mod": 98.74608649940744,
+        "n_valid": 1,
+        "note": "读数放行（相位随机 → 时域调制），1/3 帧有效",
+        "roi_bbox": [
+          0,
+          1512,
+          532,
+          1540
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "20_IMG_3182",
+          "cyc": 3.155124110866361,
+          "peak_ratio": 431.6929907910297,
+          "f_hz": 72.65746154409942,
+          "mod": 98.74608649940744,
+          "mod_raw": 98.73311379206622,
+          "sat": 3.1891035735281763,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "20_IMG_3183",
+          "cyc": 2.8839542852344207,
+          "peak_ratio": 527.5740854012824,
+          "f_hz": 66.4128542052259,
+          "mod": 98.9515606787429,
+          "mod_raw": 98.94069942296741,
+          "sat": 3.1029541446208113,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "饱和率 3.1% —— 削顶低估 Mod，请降 ISO/缩快门; 帧内周期数 2.88 < 3.0"
+        },
+        {
+          "name": "20_IMG_3184",
+          "cyc": 2.9771578175578757,
+          "peak_ratio": 569.1095400287427,
+          "f_hz": 68.5591824723907,
+          "mod": 98.94727076637888,
+          "mod_raw": 98.93569666603345,
+          "sat": 3.105841101872848,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "饱和率 3.1% —— 削顶低估 Mod，请降 ISO/缩快门; 帧内周期数 2.98 < 3.0"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 3,
+        "R_observed": 0.8544474449346124,
+        "R_predicted": 0.755424144336527,
+        "shift_std_raw": 116.17611152422381,
+        "reason": "⚠ 帧间位移 std=116.2 原始行，高 bin 判据可靠性下降"
+      }
+    },
+    {
+      "group": "03_dyson/3a/40",
+      "n_files": 3,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "40_IMG_3185",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 233.78212291615245,
+          "mod": 30.46099447837829,
+          "cyc": 5.075952263034836,
+          "peak_ratio": 73.99313461189686,
+          "sat": 6.68317481313513,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        },
+        {
+          "name": "40_IMG_3186",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 235.5548013409084,
+          "mod": 26.6171919562522,
+          "cyc": 5.114441224250232,
+          "peak_ratio": 74.23673843131506,
+          "sat": 6.590267279751407,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        },
+        {
+          "name": "40_IMG_3187",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 233.6815290770994,
+          "mod": 24.627490609436105,
+          "cyc": 5.073768137411287,
+          "peak_ratio": 74.50199784047618,
+          "sat": 6.587249097169733,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "spatial",
+        "gate_passed": false,
+        "R_combined": 0.9838231464257415,
+        "R_lo": 0.5715323385020084,
+        "R_hi": 0.85,
+        "harmonic_bins": [
+          3,
+          6,
+          9,
+          12
+        ],
+        "control_R": 0.997695386403116,
+        "reg_ok": true,
+        "low_power": true,
+        "shift_std_raw": 7.521308402578704,
+        "f_hz": null,
+        "mod": null,
+        "n_valid": 0,
+        "note": "固定空间图样，非真频闪 —— 读数不产生",
+        "roi_bbox": [
+          0,
+          1512,
+          463,
+          1471
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "40_IMG_3185",
+          "cyc": 3.0200004731026677,
+          "peak_ratio": 669.4393703377731,
+          "f_hz": 69.54578030129133,
+          "mod": 94.95766298392678,
+          "mod_raw": 94.94623358720973,
+          "sat": 3.341587406567565,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "40_IMG_3186",
+          "cyc": 2.963165439068919,
+          "peak_ratio": 704.3326382641148,
+          "f_hz": 68.236960377079,
+          "mod": 94.75227243945125,
+          "mod_raw": 94.7412929717297,
+          "sat": 3.2951336398757034,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "饱和率 3.3% —— 削顶低估 Mod，请降 ISO/缩快门; 帧内周期数 2.96 < 3.0"
+        },
+        {
+          "name": "40_IMG_3187",
+          "cyc": 2.916499371195833,
+          "peak_ratio": 719.8715008515605,
+          "f_hz": 67.1623154779368,
+          "mod": 94.6190944658764,
+          "mod_raw": 94.60847303844967,
+          "sat": 3.2936245485848663,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "饱和率 3.3% —— 削顶低估 Mod，请降 ISO/缩快门; 帧内周期数 2.92 < 3.0"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 3,
+        "R_observed": 0.9995780645968141,
+        "R_predicted": 1.0,
+        "shift_std_raw": 0.0,
+        "reason": "ok"
+      }
+    },
+    {
+      "group": "03_dyson/3a/60",
+      "n_files": 3,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "60_IMG_3188",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 36.06409309302015,
+          "cyc": 3.0,
+          "peak_ratio": 86.66863914425102,
+          "sat": 6.6360649197950785,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 6.6% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "60_IMG_3189",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 236.29760046592264,
+          "mod": 76.36373000344364,
+          "cyc": 5.130569116548262,
+          "peak_ratio": 77.77868886466611,
+          "sat": 6.596697320903671,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        },
+        {
+          "name": "60_IMG_3190",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 239.09457386416412,
+          "mod": 78.23388496484118,
+          "cyc": 5.191297898002367,
+          "peak_ratio": 75.73015313419663,
+          "sat": 6.611919459141681,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "spatial",
+        "gate_passed": false,
+        "R_combined": 0.8540926829934197,
+        "R_lo": 0.5715323385020084,
+        "R_hi": 0.85,
+        "harmonic_bins": [
+          3,
+          6,
+          9,
+          12
+        ],
+        "control_R": 0.9688799532957497,
+        "reg_ok": true,
+        "low_power": true,
+        "shift_std_raw": 30.709476486590997,
+        "f_hz": null,
+        "mod": null,
+        "n_valid": 0,
+        "note": "固定空间图样，非真频闪 —— 读数不产生",
+        "roi_bbox": [
+          0,
+          1512,
+          469,
+          1477
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "60_IMG_3188",
+          "cyc": 3.135696201130937,
+          "peak_ratio": 644.6389502996058,
+          "f_hz": 72.2100678585001,
+          "mod": 92.49904951362704,
+          "mod_raw": 92.48704669418501,
+          "sat": 3.3180324598975393,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "60_IMG_3189",
+          "cyc": 3.1099115032646445,
+          "peak_ratio": 555.0174653783907,
+          "f_hz": 71.61628751014734,
+          "mod": 92.05998482303693,
+          "mod_raw": 92.04823462244534,
+          "sat": 3.2983486604518353,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "60_IMG_3190",
+          "cyc": 3.1468615015750667,
+          "peak_ratio": 447.24527912703223,
+          "f_hz": 72.46718686844766,
+          "mod": 92.07244099050443,
+          "mod_raw": 92.06040829744514,
+          "sat": 3.3059597295708407,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 3,
+        "R_observed": 0.9917667929993469,
+        "R_predicted": 0.9975148734563929,
+        "shift_std_raw": 11.313708498984761,
+        "reason": "⚠ 帧间位移 std=11.3 原始行，高 bin 判据可靠性下降"
+      }
+    },
+    {
+      "group": "03_dyson/3a/80",
+      "n_files": 3,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "80_IMG_3191",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 71.58581817305468,
+          "cyc": 3.0,
+          "peak_ratio": 101.63113483096059,
+          "sat": 6.436471193415638,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 6.4% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "80_IMG_3192",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 238.85133225047906,
+          "mod": 77.06785488141831,
+          "cyc": 5.1860165582487205,
+          "peak_ratio": 69.26486947668587,
+          "sat": 6.566253044427647,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        },
+        {
+          "name": "80_IMG_3193",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 241.03581197471357,
+          "mod": 76.78240659724415,
+          "cyc": 5.233446681054812,
+          "peak_ratio": 62.91642623609099,
+          "sat": 6.597747123540774,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "inconclusive",
+        "gate_passed": false,
+        "R_combined": 0.7884774555230027,
+        "R_lo": 0.5715323385020084,
+        "R_hi": 0.85,
+        "harmonic_bins": [
+          3,
+          6,
+          9,
+          12
+        ],
+        "control_R": 0.9620888421507565,
+        "reg_ok": true,
+        "low_power": true,
+        "shift_std_raw": 36.072474546440986,
+        "f_hz": null,
+        "mod": null,
+        "n_valid": 0,
+        "note": "相位判别不确定，不得下频闪结论（R̄(bin 3+6+9+12)=0.788 落在 [0.57, 0.85] 灰区（n=3，功效不足））",
+        "roi_bbox": [
+          0,
+          1512,
+          428,
+          1436
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "80_IMG_3191",
+          "cyc": 3.1627993775081378,
+          "peak_ratio": 653.7952936459245,
+          "f_hz": 72.83421065800748,
+          "mod": 92.15929111216124,
+          "mod_raw": 92.14712476612551,
+          "sat": 3.218235596707819,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "80_IMG_3192",
+          "cyc": 3.1208519446540457,
+          "peak_ratio": 590.188284527299,
+          "f_hz": 71.86822837573428,
+          "mod": 91.93283375651974,
+          "mod_raw": 91.92101708448988,
+          "sat": 3.2831265222138235,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "80_IMG_3193",
+          "cyc": 3.104322448312566,
+          "peak_ratio": 591.4473035756673,
+          "f_hz": 71.48758051448593,
+          "mod": 91.94726580698229,
+          "mod_raw": 91.93557213654135,
+          "sat": 3.298873561770387,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 3,
+        "R_observed": 0.9833660478317134,
+        "R_predicted": 0.9892534426840821,
+        "shift_std_raw": 23.55136231020759,
+        "reason": "⚠ 帧间位移 std=23.6 原始行，高 bin 判据可靠性下降"
+      }
+    },
+    {
+      "group": "03_dyson/3a/Full",
+      "n_files": 3,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "Full_IMG_3176",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 54.82445531348137,
+          "cyc": 3.0,
+          "peak_ratio": 94.4493972378527,
+          "sat": 6.719524229444865,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 6.7% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "Full_IMG_3177",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 65.5143404086227,
+          "cyc": 3.0,
+          "peak_ratio": 79.96354915624448,
+          "sat": 6.681993785168388,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 6.7% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "Full_IMG_3178",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 58.604491321711926,
+          "cyc": 3.0,
+          "peak_ratio": 59.45479409048153,
+          "sat": 6.678319475938524,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 6.7% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "inconclusive",
+        "gate_passed": false,
+        "R_combined": 0.8362250569371391,
+        "R_lo": 0.5715323385020084,
+        "R_hi": 0.85,
+        "harmonic_bins": [
+          3,
+          6,
+          9,
+          12
+        ],
+        "control_R": 0.97913421909119,
+        "reg_ok": true,
+        "low_power": true,
+        "shift_std_raw": 28.224149172658308,
+        "f_hz": null,
+        "mod": null,
+        "n_valid": 0,
+        "note": "相位判别不确定，不得下频闪结论（R̄(bin 3+6+9+12)=0.836 落在 [0.57, 0.85] 灰区（n=3，功效不足））",
+        "roi_bbox": [
+          0,
+          1512,
+          474,
+          1482
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "Full_IMG_3176",
+          "cyc": 3.0711246132863925,
+          "peak_ratio": 716.5459571133512,
+          "f_hz": 70.7230874749081,
+          "mod": 89.41966026561434,
+          "mod_raw": 89.40852997189428,
+          "sat": 3.3597621147224324,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "Full_IMG_3177",
+          "cyc": 3.089142793388373,
+          "peak_ratio": 653.0238997735873,
+          "f_hz": 71.13801734196008,
+          "mod": 89.90304523902715,
+          "mod_raw": 89.89172308883673,
+          "sat": 3.340996892584194,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "Full_IMG_3178",
+          "cyc": 3.085107996047736,
+          "peak_ratio": 758.662427457482,
+          "f_hz": 71.04510241300184,
+          "mod": 90.14527298414124,
+          "mod_raw": 90.13394996385608,
+          "sat": 3.339159737969262,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 3,
+        "R_observed": 0.9853951697500302,
+        "R_predicted": 0.9931045119509669,
+        "shift_std_raw": 18.856180831641264,
+        "reason": "⚠ 帧间位移 std=18.9 原始行，高 bin 判据可靠性下降"
+      }
+    },
+    {
+      "group": "03_dyson/3b/Cold",
+      "n_files": 5,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "Cold_IMG_3194",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 163.41929836931018,
+          "mod": 100.21020303553438,
+          "cyc": 3.5482121003699407,
+          "peak_ratio": 476.72290042120926,
+          "sat": 0.8080855799109767,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=100% 超物理上限 100% —— 非时域纹波，读数无效"
+        },
+        {
+          "name": "Cold_IMG_3195",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 170.91502146408325,
+          "mod": 100.23529825153942,
+          "cyc": 3.7109616388350437,
+          "peak_ratio": 438.18909639708374,
+          "sat": 0.767012051734274,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=100% 超物理上限 100% —— 非时域纹波，读数无效"
+        },
+        {
+          "name": "Cold_IMG_3196",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 179.3589601578398,
+          "mod": 100.21496181446004,
+          "cyc": 3.8942991378142677,
+          "peak_ratio": 354.7835085579861,
+          "sat": 0.8667433022591754,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=100% 超物理上限 100% —— 非时域纹波，读数无效"
+        },
+        {
+          "name": "Cold_IMG_3197",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 172.05848225151993,
+          "mod": 100.22597113092048,
+          "cyc": 3.7357888253593208,
+          "peak_ratio": 468.27191165298194,
+          "sat": 0.7996871588141429,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=100% 超物理上限 100% —— 非时域纹波，读数无效"
+        },
+        {
+          "name": "Cold_IMG_3198",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 171.36450161283273,
+          "mod": 100.22505492084916,
+          "cyc": 3.7207208956583395,
+          "peak_ratio": 340.79361118024127,
+          "sat": 0.8600508104476358,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=100% 超物理上限 100% —— 非时域纹波，读数无效"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "temporal",
+        "gate_passed": true,
+        "R_combined": 0.3239464395319127,
+        "R_lo": 0.45623124561296274,
+        "R_hi": 0.7740800992145451,
+        "harmonic_bins": [
+          8,
+          16,
+          24,
+          32
+        ],
+        "control_R": 0.8870422924003608,
+        "reg_ok": true,
+        "low_power": false,
+        "shift_std_raw": 113.74127247875424,
+        "f_hz": 175.69937524838346,
+        "mod": 100.0768672677918,
+        "n_valid": 5,
+        "note": "读数放行（相位随机 → 时域调制），5/5 帧有效",
+        "roi_bbox": [
+          0,
+          1512,
+          545,
+          1553
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "Cold_IMG_3194",
+          "cyc": 7.07349920152749,
+          "peak_ratio": 580.7647007840359,
+          "f_hz": 162.89137230677076,
+          "mod": 100.06606392173872,
+          "mod_raw": 100.0,
+          "sat": 0.40404278995548837,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "Cold_IMG_3195",
+          "cyc": 7.629682118385962,
+          "peak_ratio": 582.1877327549121,
+          "f_hz": 175.69937524838346,
+          "mod": 100.0768672677918,
+          "mod_raw": 100.0,
+          "sat": 0.383506025867137,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "Cold_IMG_3196",
+          "cyc": 7.673217257304852,
+          "peak_ratio": 555.7563560844983,
+          "f_hz": 176.7019198617387,
+          "mod": 100.07774746195025,
+          "mod_raw": 100.0,
+          "sat": 0.4333716511295877,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "Cold_IMG_3197",
+          "cyc": 7.633642276813777,
+          "peak_ratio": 606.6577674402708,
+          "f_hz": 175.79057136256688,
+          "mod": 100.07694712683238,
+          "mod_raw": 100.0,
+          "sat": 0.39984357940707144,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "Cold_IMG_3198",
+          "cyc": 7.178895923356602,
+          "peak_ratio": 476.17706260738447,
+          "f_hz": 165.31849022482635,
+          "mod": 100.06804826816553,
+          "mod_raw": 100.0,
+          "sat": 0.4300254052238179,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 8,
+        "R_observed": 0.5219498073945403,
+        "R_predicted": 0.43739090240829126,
+        "shift_std_raw": 111.93140756731329,
+        "reason": "⚠ 帧间位移 std=111.9 原始行，高 bin 判据可靠性下降"
+      }
+    },
+    {
+      "group": "03_dyson/3b/Warm",
+      "n_files": 5,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "Warm_IMG_3199",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 169.29326954397501,
+          "mod": 100.19712773302066,
+          "cyc": 3.6757496421850395,
+          "peak_ratio": 455.9526250124726,
+          "sat": 0.9877330561854372,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=100% 超物理上限 100% —— 非时域纹波，读数无效"
+        },
+        {
+          "name": "Warm_IMG_3200",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 178.6508076037457,
+          "mod": 100.20799529451125,
+          "cyc": 3.8789235029509594,
+          "peak_ratio": 442.3824046645841,
+          "sat": 1.075785252372554,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=100% 超物理上限 100% —— 非时域纹波，读数无效"
+        },
+        {
+          "name": "Warm_IMG_3201",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 167.42930971675872,
+          "mod": 100.21410888606677,
+          "cyc": 3.635278749949374,
+          "peak_ratio": 284.324080693011,
+          "sat": 1.221051692281851,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=100% 超物理上限 100% —— 非时域纹波，读数无效"
+        },
+        {
+          "name": "Warm_IMG_3202",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 167.87043851545693,
+          "mod": 100.21380409249775,
+          "cyc": 3.644856679587926,
+          "peak_ratio": 404.30231506377646,
+          "sat": 1.1463844797178129,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=100% 超物理上限 100% —— 非时域纹波，读数无效"
+        },
+        {
+          "name": "Warm_IMG_3203",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 178.23197676994528,
+          "mod": 100.21286743994824,
+          "cyc": 3.8698297138616176,
+          "peak_ratio": 407.2007948148251,
+          "sat": 1.0075480809607793,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=100% 超物理上限 100% —— 非时域纹波，读数无效"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "temporal",
+        "gate_passed": true,
+        "R_combined": 0.3415997784845186,
+        "R_lo": 0.45623124561296274,
+        "R_hi": 0.7740800992145451,
+        "harmonic_bins": [
+          7,
+          14,
+          21,
+          28
+        ],
+        "control_R": 0.9208156097080176,
+        "reg_ok": true,
+        "low_power": false,
+        "shift_std_raw": 94.21087849559598,
+        "f_hz": 165.88758182078325,
+        "mod": 100.0685177976914,
+        "n_valid": 5,
+        "note": "读数放行（相位随机 → 时域调制），5/5 帧有效",
+        "roi_bbox": [
+          0,
+          1512,
+          485,
+          1493
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "Warm_IMG_3199",
+          "cyc": 7.203608521038056,
+          "peak_ratio": 617.6353162309633,
+          "f_hz": 165.88758182078325,
+          "mod": 100.0685177976914,
+          "mod_raw": 100.0,
+          "sat": 0.4938665280927186,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "Warm_IMG_3200",
+          "cyc": 7.80816128791689,
+          "peak_ratio": 724.7781736041297,
+          "f_hz": 179.80946503913194,
+          "mod": 100.08050765330827,
+          "mod_raw": 100.0,
+          "sat": 0.537892626186277,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "Warm_IMG_3201",
+          "cyc": 6.9726041664400435,
+          "peak_ratio": 434.6126803734084,
+          "f_hz": 160.5679210337736,
+          "mod": 100.06419187591335,
+          "mod_raw": 100.0,
+          "sat": 0.6105258461409255,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "Warm_IMG_3202",
+          "cyc": 7.090127421677664,
+          "peak_ratio": 554.7016943208736,
+          "f_hz": 163.27429361942126,
+          "mod": 100.0663750344015,
+          "mod_raw": 100.0,
+          "sat": 0.5731922398589064,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "Warm_IMG_3203",
+          "cyc": 7.818628389567295,
+          "peak_ratio": 636.0105119587444,
+          "f_hz": 180.05050564765298,
+          "mod": 100.08072376642885,
+          "mod_raw": 100.0,
+          "sat": 0.5037740404803897,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "inconclusive",
+        "gate_bin": 7,
+        "R_observed": 0.26709016672288893,
+        "R_predicted": 0.3256460539975501,
+        "shift_std_raw": 94.16920940519783,
+        "reason": "⚠ 帧间位移 std=94.2 原始行，高 bin 判据可靠性下降"
+      }
+    },
+    {
+      "group": "03_dyson/3b/Half",
+      "n_files": 5,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "Half_IMG_3204",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 169.9689779529164,
+          "mod": 100.1973411778698,
+          "cyc": 3.690420839386666,
+          "peak_ratio": 428.29027794933023,
+          "sat": 0.96424372218023,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=100% 超物理上限 100% —— 非时域纹波，读数无效"
+        },
+        {
+          "name": "Half_IMG_3205",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 173.62355555478763,
+          "mod": 100.18992450634238,
+          "cyc": 3.769770197743326,
+          "peak_ratio": 294.43159449665404,
+          "sat": 0.879603384563702,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=100% 超物理上限 100% —— 非时域纹波，读数无效"
+        },
+        {
+          "name": "Half_IMG_3206",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 170.6422694457667,
+          "mod": 100.19009975344892,
+          "cyc": 3.705039559732708,
+          "peak_ratio": 301.1899708796321,
+          "sat": 0.9280255312001344,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=100% 超物理上限 100% —— 非时域纹波，读数无效"
+        },
+        {
+          "name": "Half_IMG_3207",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 169.48042897670038,
+          "mod": 100.18704813413069,
+          "cyc": 3.6798133076793906,
+          "peak_ratio": 365.37985772233617,
+          "sat": 0.9861583522297808,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=100% 超物理上限 100% —— 非时域纹波，读数无效"
+        },
+        {
+          "name": "Half_IMG_3208",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 170.18743339375087,
+          "mod": 100.19043703553073,
+          "cyc": 3.6951640138238044,
+          "peak_ratio": 363.5231411329194,
+          "sat": 1.0284129083732259,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=100% 超物理上限 100% —— 非时域纹波，读数无效"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "temporal",
+        "gate_passed": true,
+        "R_combined": 0.18772473355793515,
+        "R_lo": 0.45623124561296274,
+        "R_hi": 0.7740800992145451,
+        "harmonic_bins": [
+          7,
+          14,
+          21,
+          28
+        ],
+        "control_R": 0.9383417578467117,
+        "reg_ok": true,
+        "low_power": false,
+        "shift_std_raw": 66.06036188533324,
+        "f_hz": 166.30873089256224,
+        "mod": 100.06886630796579,
+        "n_valid": 5,
+        "note": "读数放行（相位随机 → 时域调制），5/5 帧有效",
+        "roi_bbox": [
+          0,
+          1512,
+          452,
+          1460
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "Half_IMG_3204",
+          "cyc": 7.206125249048435,
+          "peak_ratio": 583.2357162520891,
+          "f_hz": 165.94553804126957,
+          "mod": 100.06856570522397,
+          "mod_raw": 100.0,
+          "sat": 0.482121861090115,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "Half_IMG_3205",
+          "cyc": 7.384443311283482,
+          "peak_ratio": 416.2443543937194,
+          "f_hz": 170.05191778869053,
+          "mod": 100.07200278572043,
+          "mod_raw": 100.0,
+          "sat": 0.439801692281851,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "Half_IMG_3206",
+          "cyc": 7.2232847215755625,
+          "peak_ratio": 426.6882031374311,
+          "f_hz": 166.34069324640487,
+          "mod": 100.06889279367466,
+          "mod_raw": 100.0,
+          "sat": 0.4640127656000672,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "Half_IMG_3207",
+          "cyc": 7.185149910416716,
+          "peak_ratio": 506.6888497051705,
+          "f_hz": 165.46250954335412,
+          "mod": 100.06816693864205,
+          "mod_raw": 100.0,
+          "sat": 0.4930791761148904,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "Half_IMG_3208",
+          "cyc": 7.221896767866393,
+          "peak_ratio": 488.37602269763505,
+          "f_hz": 166.30873089256224,
+          "mod": 100.06886630796579,
+          "mod_raw": 100.0,
+          "sat": 0.5142064541866129,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 7,
+        "R_observed": 0.5764540916513374,
+        "R_predicted": 0.5945158991281562,
+        "shift_std_raw": 66.04725580976094,
+        "reason": "⚠ 帧间位移 std=66.0 原始行，高 bin 判据可靠性下降"
+      }
+    },
+    {
+      "group": "03_dyson/4/texture/Wall",
+      "n_files": 2,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "Wall_IMG_3238",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 14.418755984788415,
+          "cyc": 3.0,
+          "peak_ratio": 61.27182569371018,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "Wall_IMG_3239",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 12.50849683599057,
+          "cyc": 3.0,
+          "peak_ratio": 72.9866362022149,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "inconclusive",
+        "gate_passed": false,
+        "R_combined": null,
+        "R_lo": null,
+        "R_hi": null,
+        "harmonic_bins": [],
+        "control_R": null,
+        "reg_ok": false,
+        "low_power": true,
+        "shift_std_raw": null,
+        "f_hz": null,
+        "mod": null,
+        "n_valid": 0,
+        "note": "相位判别不确定，不得下频闪结论（帧数 2 <3，相位统计不可靠）",
+        "roi_bbox": [
+          0,
+          1512,
+          471,
+          1479
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "Wall_IMG_3238",
+          "cyc": 3.0,
+          "peak_ratio": 130.18885341084646,
+          "f_hz": 69.08520139717912,
+          "mod": 35.75555432925972,
+          "mod_raw": 35.751777450765886,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "Wall_IMG_3239",
+          "cyc": 3.0,
+          "peak_ratio": 119.24594776840853,
+          "f_hz": 69.08520139717912,
+          "mod": 36.592421609975986,
+          "mod_raw": 36.58855633273979,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        }
+      ]
+    },
+    {
+      "group": "03_dyson/4/texture/Poster",
+      "n_files": 2,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "Poster_IMG_3240",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 20.900634720856264,
+          "cyc": 3.0,
+          "peak_ratio": 57.371268890762735,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "Poster_IMG_3241",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 20.741934704381954,
+          "cyc": 3.0,
+          "peak_ratio": 66.79164053654353,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "inconclusive",
+        "gate_passed": false,
+        "R_combined": null,
+        "R_lo": null,
+        "R_hi": null,
+        "harmonic_bins": [],
+        "control_R": null,
+        "reg_ok": false,
+        "low_power": true,
+        "shift_std_raw": null,
+        "f_hz": null,
+        "mod": null,
+        "n_valid": 0,
+        "note": "相位判别不确定，不得下频闪结论（帧数 2 <3，相位统计不可靠）",
+        "roi_bbox": [
+          0,
+          1512,
+          715,
+          1723
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "Poster_IMG_3240",
+          "cyc": 5.626887047816299,
+          "peak_ratio": 48.37026815815738,
+          "f_hz": 129.57820831252258,
+          "mod": 63.141863762830475,
+          "mod_raw": 63.11840170368569,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "周期性不足 peak_ratio=48 < 50.0"
+        },
+        {
+          "name": "Poster_IMG_3241",
+          "cyc": 5.563838787166974,
+          "peak_ratio": 50.25548447355945,
+          "f_hz": 128.1263077176224,
+          "mod": 63.416010062757195,
+          "mod_raw": 63.392971180658066,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        }
+      ]
+    },
+    {
+      "group": "03_dyson/4/texture/complex",
+      "n_files": 2,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "complex_IMG_3242",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 21.222191114889455,
+          "cyc": 3.0,
+          "peak_ratio": 74.37851740992059,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "complex_IMG_3243",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 21.84129213258225,
+          "cyc": 3.0,
+          "peak_ratio": 78.95104725512367,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "inconclusive",
+        "gate_passed": false,
+        "R_combined": null,
+        "R_lo": null,
+        "R_hi": null,
+        "harmonic_bins": [],
+        "control_R": null,
+        "reg_ok": false,
+        "low_power": true,
+        "shift_std_raw": null,
+        "f_hz": null,
+        "mod": null,
+        "n_valid": 0,
+        "note": "相位判别不确定，不得下频闪结论（帧数 2 <3，相位统计不可靠）",
+        "roi_bbox": [
+          0,
+          1512,
+          539,
+          1547
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "complex_IMG_3242",
+          "cyc": 3.0,
+          "peak_ratio": 101.46734782319605,
+          "f_hz": 69.08520139717912,
+          "mod": 72.91638019090385,
+          "mod_raw": 72.90867799432607,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "complex_IMG_3243",
+          "cyc": 3.0,
+          "peak_ratio": 104.03391111762924,
+          "f_hz": 69.08520139717912,
+          "mod": 72.84972317100126,
+          "mod_raw": 72.84202801544045,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        }
+      ]
+    },
+    {
+      "group": "03_dyson/4/overexposure",
+      "n_files": 2,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "ISO800_IMG_3229",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 21.04507309384347,
+          "cyc": 3.0,
+          "peak_ratio": 27.46582406596409,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "ISO800_IMG_3230",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 21.119714688816536,
+          "cyc": 3.0,
+          "peak_ratio": 28.911996075035997,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "inconclusive",
+        "gate_passed": false,
+        "R_combined": null,
+        "R_lo": null,
+        "R_hi": null,
+        "harmonic_bins": [],
+        "control_R": null,
+        "reg_ok": false,
+        "low_power": true,
+        "shift_std_raw": null,
+        "f_hz": null,
+        "mod": null,
+        "n_valid": 0,
+        "note": "相位判别不确定，不得下频闪结论（帧数 2 <3，相位统计不可靠）",
+        "roi_bbox": [
+          0,
+          1512,
+          495,
+          1503
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "ISO800_IMG_3229",
+          "cyc": 3.0,
+          "peak_ratio": 66.93961512839405,
+          "f_hz": 69.08520139717912,
+          "mod": 63.10559653491373,
+          "mod_raw": 63.09810122040636,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "ISO800_IMG_3230",
+          "cyc": 3.0,
+          "peak_ratio": 65.85486361891424,
+          "f_hz": 69.08520139717912,
+          "mod": 62.89675989361731,
+          "mod_raw": 62.88928938350754,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        }
+      ]
+    },
+    {
+      "group": "05_noisefloor/B1_iso400",
+      "n_files": 10,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "IMG_3265",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 159.66392282914748,
+          "mod": 88.76440284258167,
+          "cyc": 3.466674184921755,
+          "peak_ratio": 158.2352846007599,
+          "sat": 1.9737601830855798,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3266",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 160.0849859113967,
+          "mod": 88.76851091563366,
+          "cyc": 3.4758164413037367,
+          "peak_ratio": 141.70073747472267,
+          "sat": 1.9640495086923657,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3267",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 159.9284194412671,
+          "mod": 88.84290697491073,
+          "cyc": 3.4724170200030122,
+          "peak_ratio": 140.24378462296488,
+          "sat": 1.9969870664315108,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3268",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 160.38011260352926,
+          "mod": 88.82806231464251,
+          "cyc": 3.48222432648386,
+          "peak_ratio": 137.63910972422573,
+          "sat": 1.9762534643487026,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3269",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 160.49557253286235,
+          "mod": 88.82086155176674,
+          "cyc": 3.484731229416717,
+          "peak_ratio": 138.31944610060194,
+          "sat": 1.9850455614344502,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3270",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 161.1347135374374,
+          "mod": 88.78069609498331,
+          "cyc": 3.4986084634331727,
+          "peak_ratio": 128.8731498647264,
+          "sat": 1.959456622155035,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3271",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 160.89260035272127,
+          "mod": 88.77574024698926,
+          "cyc": 3.493351624490397,
+          "peak_ratio": 130.84283235607776,
+          "sat": 1.969823423196439,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3272",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 160.79886692519287,
+          "mod": 88.78157080434595,
+          "cyc": 3.4913164543172033,
+          "peak_ratio": 133.2818390477396,
+          "sat": 1.9702170991853531,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3273",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 159.8345829836032,
+          "mod": 88.63714112406167,
+          "cyc": 3.470379612806547,
+          "peak_ratio": 140.59645840073856,
+          "sat": 1.9935752078609221,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3274",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 159.39982770137198,
+          "mod": 88.66016545317143,
+          "cyc": 3.4609400669970527,
+          "peak_ratio": 134.5725088258104,
+          "sat": 2.0032858822541364,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "spatial",
+        "gate_passed": false,
+        "R_combined": 0.9834287191717616,
+        "R_lo": 0.3401778006909184,
+        "R_hi": 0.7,
+        "harmonic_bins": [
+          3,
+          6,
+          9,
+          12
+        ],
+        "control_R": 0.9979119291414243,
+        "reg_ok": true,
+        "low_power": false,
+        "shift_std_raw": 9.756554297179072,
+        "f_hz": null,
+        "mod": null,
+        "n_valid": 0,
+        "note": "固定空间图样，非真频闪 —— 读数不产生",
+        "roi_bbox": [
+          0,
+          1512,
+          500,
+          1508
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "IMG_3265",
+          "cyc": 3.0,
+          "peak_ratio": 1295.6592155370306,
+          "f_hz": 69.08520139717912,
+          "mod": 99.36772174549164,
+          "mod_raw": 99.35591942735729,
+          "sat": 0.9868800915427899,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3266",
+          "cyc": 3.0,
+          "peak_ratio": 1141.1335866200304,
+          "f_hz": 69.08520139717912,
+          "mod": 99.3823043627066,
+          "mod_raw": 99.37050031253408,
+          "sat": 0.9820247543461829,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3267",
+          "cyc": 3.0,
+          "peak_ratio": 1144.3447618010512,
+          "f_hz": 69.08520139717912,
+          "mod": 99.37457051541787,
+          "mod_raw": 99.3627673838266,
+          "sat": 0.9984935332157554,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3268",
+          "cyc": 3.0,
+          "peak_ratio": 1080.7450243721712,
+          "f_hz": 69.08520139717912,
+          "mod": 99.35663509878772,
+          "mod_raw": 99.34483409746058,
+          "sat": 0.9881267321743513,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3269",
+          "cyc": 3.0,
+          "peak_ratio": 1100.01110854871,
+          "f_hz": 69.08520139717912,
+          "mod": 99.37486361298602,
+          "mod_raw": 99.36306044658232,
+          "sat": 0.9925227807172251,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3270",
+          "cyc": 3.0,
+          "peak_ratio": 1036.0981063871966,
+          "f_hz": 69.08520139717912,
+          "mod": 99.3401173122742,
+          "mod_raw": 99.32831827283334,
+          "sat": 0.9797283110775175,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3271",
+          "cyc": 3.0,
+          "peak_ratio": 1084.2311365435696,
+          "f_hz": 69.08520139717912,
+          "mod": 99.32132761895566,
+          "mod_raw": 99.30953081124494,
+          "sat": 0.9849117115982196,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3272",
+          "cyc": 3.0,
+          "peak_ratio": 1048.6766783806017,
+          "f_hz": 69.08520139717912,
+          "mod": 99.33099580261957,
+          "mod_raw": 99.3191978465784,
+          "sat": 0.9851085495926766,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3273",
+          "cyc": 3.0,
+          "peak_ratio": 1136.6380388630887,
+          "f_hz": 69.08520139717912,
+          "mod": 99.29230344691632,
+          "mod_raw": 99.28051008652737,
+          "sat": 0.9967876039304611,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3274",
+          "cyc": 3.0,
+          "peak_ratio": 1065.4413963576715,
+          "f_hz": 69.08520139717912,
+          "mod": 99.31023215950867,
+          "mod_raw": 99.29843666965186,
+          "sat": 1.0016429411270682,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 3,
+        "R_observed": 0.9985019916717636,
+        "R_predicted": 0.9996891820008161,
+        "shift_std_raw": 4.0,
+        "reason": "ok"
+      }
+    },
+    {
+      "group": "05_noisefloor/B2_iso100",
+      "n_files": 3,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "IMG_3277",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 71.9178486262352,
+          "cyc": 3.0,
+          "peak_ratio": 290.8307097536719,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3278",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 72.49333066294865,
+          "cyc": 3.0,
+          "peak_ratio": 280.62777440179116,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3279",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 72.63674605598487,
+          "cyc": 3.0,
+          "peak_ratio": 290.32326718606504,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "spatial",
+        "gate_passed": false,
+        "R_combined": 0.9973732597640156,
+        "R_lo": 0.5715323385020084,
+        "R_hi": 0.85,
+        "harmonic_bins": [
+          3,
+          6,
+          9,
+          12
+        ],
+        "control_R": 0.999561146328259,
+        "reg_ok": true,
+        "low_power": true,
+        "shift_std_raw": 4.509673643395601,
+        "f_hz": null,
+        "mod": null,
+        "n_valid": 0,
+        "note": "固定空间图样，非真频闪 —— 读数不产生",
+        "roi_bbox": [
+          0,
+          1512,
+          518,
+          1526
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "IMG_3277",
+          "cyc": 3.0,
+          "peak_ratio": 4001.5832385576205,
+          "f_hz": 69.08520139717912,
+          "mod": 97.03635075183824,
+          "mod_raw": 97.02482534034594,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3278",
+          "cyc": 3.0,
+          "peak_ratio": 3735.5843992497944,
+          "f_hz": 69.08520139717912,
+          "mod": 97.08822414152382,
+          "mod_raw": 97.076692568813,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3279",
+          "cyc": 3.0,
+          "peak_ratio": 4015.3637393611207,
+          "f_hz": 69.08520139717912,
+          "mod": 97.05740118401505,
+          "mod_raw": 97.04587327227524,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 3,
+        "R_observed": 0.9997411679844929,
+        "R_predicted": 1.0,
+        "shift_std_raw": 0.0,
+        "reason": "ok"
+      }
+    },
+    {
+      "group": "05_noisefloor/B2_iso800",
+      "n_files": 3,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "IMG_3280",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 181.02179720976955,
+          "mod": 81.5483792099155,
+          "cyc": 3.9304031879936234,
+          "peak_ratio": 169.70722084334102,
+          "sat": 0.3397423784328546,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3281",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 181.94583999133664,
+          "mod": 81.44937629393688,
+          "cyc": 3.9504663005606973,
+          "peak_ratio": 178.4326390161362,
+          "sat": 0.26835579910976737,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3282",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 181.25144464976373,
+          "mod": 81.34209325374098,
+          "cyc": 3.9353893666979576,
+          "peak_ratio": 204.58392353401086,
+          "sat": 0.31297241118669694,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "spatial",
+        "gate_passed": false,
+        "R_combined": 0.998787979995464,
+        "R_lo": 0.5715323385020084,
+        "R_hi": 0.85,
+        "harmonic_bins": [
+          3,
+          6,
+          9,
+          12
+        ],
+        "control_R": 0.9998233553033103,
+        "reg_ok": true,
+        "low_power": true,
+        "shift_std_raw": 2.9410113182685915,
+        "f_hz": null,
+        "mod": null,
+        "n_valid": 0,
+        "note": "固定空间图样，非真频闪 —— 读数不产生",
+        "roi_bbox": [
+          0,
+          1512,
+          401,
+          1409
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "IMG_3280",
+          "cyc": 3.0,
+          "peak_ratio": 2346.871453009683,
+          "f_hz": 69.08520139717912,
+          "mod": 98.79235683245217,
+          "mod_raw": 98.78062285280468,
+          "sat": 0.1698711892164273,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3281",
+          "cyc": 3.0,
+          "peak_ratio": 2563.0457018027923,
+          "f_hz": 69.08520139717912,
+          "mod": 98.7651360579198,
+          "mod_raw": 98.75340531139707,
+          "sat": 0.13417789955488368,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3282",
+          "cyc": 3.0,
+          "peak_ratio": 2826.7601350966634,
+          "f_hz": 69.08520139717912,
+          "mod": 98.77367027585781,
+          "mod_raw": 98.76193851569047,
+          "sat": 0.15648620559334847,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 3,
+        "R_observed": 0.9998885558357475,
+        "R_predicted": 1.0,
+        "shift_std_raw": 0.0,
+        "reason": "ok"
+      }
+    },
+    {
+      "group": "05_noisefloor/B3_dark",
+      "n_files": 3,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "IMG_3283",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 8703.54355045809,
+          "mod": null,
+          "cyc": 188.97412270148217,
+          "peak_ratio": 5.286334198390959,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "周期性不足 peak_ratio=5 < 50.0; 曝光相对信号周期过长（sinc增益 0.07），高频被压制; 画面过暗（DC=-0.5 DN），请对准更亮的均匀发光面"
+        },
+        {
+          "name": "IMG_3284",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 8700.31449386514,
+          "mod": null,
+          "cyc": 188.90401239143793,
+          "peak_ratio": 5.637579175415027,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "周期性不足 peak_ratio=6 < 50.0; 曝光相对信号周期过长（sinc增益 0.07），高频被压制; 画面过暗（DC=-0.5 DN），请对准更亮的均匀发光面"
+        },
+        {
+          "name": "IMG_3285",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 8700.602782506416,
+          "mod": null,
+          "cyc": 188.9102718066697,
+          "peak_ratio": 5.598016412466671,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "周期性不足 peak_ratio=6 < 50.0; 曝光相对信号周期过长（sinc增益 0.07），高频被压制; 画面过暗（DC=-0.5 DN），请对准更亮的均匀发光面"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "spatial",
+        "gate_passed": false,
+        "R_combined": 0.9996596118437074,
+        "R_lo": 0.5963851522443941,
+        "R_hi": 0.85,
+        "harmonic_bins": [
+          378,
+          756
+        ],
+        "control_R": 0.6333065772381565,
+        "reg_ok": true,
+        "low_power": true,
+        "shift_std_raw": 163.68819128629525,
+        "f_hz": null,
+        "mod": null,
+        "n_valid": 0,
+        "note": "固定空间图样，非真频闪 —— 读数不产生",
+        "roi_bbox": [
+          0,
+          1512,
+          498,
+          1506
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "IMG_3283",
+          "cyc": 377.9567809598778,
+          "peak_ratio": 7.518357914763223,
+          "f_hz": 8703.74011068089,
+          "mod": null,
+          "mod_raw": null,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "1 分位为负（-0.8 DN），已夹至 0 —— 暗相位触及 0 DN，符合深度 PWM 预期；若同时 h/med 低则应怀疑黑电平标定; 周期性不足 peak_ratio=8 < 50.0; 曝光相对信号周期过长（sinc增益 0.07），高频被压制; 画面过暗（DC=-0.5 DN），请对准更亮的均匀发光面"
+        },
+        {
+          "name": "IMG_3284",
+          "cyc": 377.97363128540474,
+          "peak_ratio": 8.045410873057241,
+          "f_hz": 8704.128146725103,
+          "mod": null,
+          "mod_raw": null,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "1 分位为负（-0.8 DN），已夹至 0 —— 暗相位触及 0 DN，符合深度 PWM 预期；若同时 h/med 低则应怀疑黑电平标定; 周期性不足 peak_ratio=8 < 50.0; 曝光相对信号周期过长（sinc增益 0.07），高频被压制; 画面过暗（DC=-0.5 DN），请对准更亮的均匀发光面"
+        },
+        {
+          "name": "IMG_3285",
+          "cyc": 377.94448503881404,
+          "peak_ratio": 6.748080691617313,
+          "f_hz": 8703.45695528654,
+          "mod": null,
+          "mod_raw": null,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "1 分位为负（-0.8 DN），已夹至 0 —— 暗相位触及 0 DN，符合深度 PWM 预期；若同时 h/med 低则应怀疑黑电平标定; 周期性不足 peak_ratio=7 < 50.0; 曝光相对信号周期过长（sinc增益 0.07），高频被压制; 画面过暗（DC=-0.5 DN），请对准更亮的均匀发光面"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 378,
+        "R_observed": 0.9984846052719429,
+        "R_predicted": 1.0,
+        "shift_std_raw": 123.47559362976241,
+        "reason": "⚠ 帧间位移 std=123.5 原始行，高 bin 判据可靠性下降"
+      }
+    },
+    {
+      "group": "07_phase/E2-1_positive_dyson_dim",
+      "n_files": 10,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "IMG_3286",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 172.54213416280894,
+          "mod": 100.66845125899525,
+          "cyc": 3.7462900304258397,
+          "peak_ratio": 1388.8580494792309,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=101% 超物理上限 100% —— 非时域纹波，读数无效"
+        },
+        {
+          "name": "IMG_3287",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 172.5525804996903,
+          "mod": 100.73423637706144,
+          "cyc": 3.746516844635036,
+          "peak_ratio": 1389.7334241726303,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=101% 超物理上限 100% —— 非时域纹波，读数无效"
+        },
+        {
+          "name": "IMG_3288",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 172.64041770803982,
+          "mod": 100.75211648511659,
+          "cyc": 3.748423994210627,
+          "peak_ratio": 1482.4056823083938,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=101% 超物理上限 100% —— 非时域纹波，读数无效"
+        },
+        {
+          "name": "IMG_3289",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 172.69944142507674,
+          "mod": 100.74970146172072,
+          "cyc": 3.749705536042522,
+          "peak_ratio": 1430.9606255771491,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=101% 超物理上限 100% —— 非时域纹波，读数无效"
+        },
+        {
+          "name": "IMG_3290",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 172.59432567872346,
+          "mod": 100.76145719513596,
+          "cyc": 3.7474232293206606,
+          "peak_ratio": 1434.1131523764882,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=101% 超物理上限 100% —— 非时域纹波，读数无效"
+        },
+        {
+          "name": "IMG_3291",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 172.59865779768606,
+          "mod": 100.80171495191355,
+          "cyc": 3.7475172896738553,
+          "peak_ratio": 1397.7669015865188,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=101% 超物理上限 100% —— 非时域纹波，读数无效"
+        },
+        {
+          "name": "IMG_3292",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 172.48119236028066,
+          "mod": 100.79115614365725,
+          "cyc": 3.7449668425079685,
+          "peak_ratio": 1595.4926753633856,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=101% 超物理上限 100% —— 非时域纹波，读数无效"
+        },
+        {
+          "name": "IMG_3293",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 172.57068528867583,
+          "mod": 100.67826878562538,
+          "cyc": 3.7469099416070217,
+          "peak_ratio": 1350.249082119293,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=101% 超物理上限 100% —— 非时域纹波，读数无效"
+        },
+        {
+          "name": "IMG_3294",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 172.48897209550108,
+          "mod": 100.73803364934324,
+          "cyc": 3.7451357586085896,
+          "peak_ratio": 1613.067387135523,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=101% 超物理上限 100% —— 非时域纹波，读数无效"
+        },
+        {
+          "name": "IMG_3295",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 172.52801892700163,
+          "mod": 100.72878269786918,
+          "cyc": 3.745983555909116,
+          "peak_ratio": 1585.7014356555492,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=101% 超物理上限 100% —— 非时域纹波，读数无效"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "temporal",
+        "gate_passed": true,
+        "R_combined": 0.13401950710978833,
+        "R_lo": 0.3401778006909184,
+        "R_hi": 0.7,
+        "harmonic_bins": [
+          7,
+          14,
+          21,
+          28
+        ],
+        "control_R": 0.6858905947285223,
+        "reg_ok": true,
+        "low_power": false,
+        "shift_std_raw": 63.760559258210485,
+        "f_hz": 169.36369772571743,
+        "mod": 100.06351362396782,
+        "n_valid": 10,
+        "note": "读数放行（相位随机 → 时域调制），10/10 帧有效",
+        "roi_bbox": [
+          0,
+          1512,
+          270,
+          1278
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "IMG_3286",
+          "cyc": 7.352421174279486,
+          "peak_ratio": 2486.6641000006143,
+          "f_hz": 169.31449919399415,
+          "mod": 100.06347671268874,
+          "mod_raw": 100.0,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3287",
+          "cyc": 7.354356254397425,
+          "peak_ratio": 2561.4011039915317,
+          "f_hz": 169.35906099388333,
+          "mod": 100.06351014475042,
+          "mod_raw": 100.0,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3288",
+          "cyc": 7.355555304510446,
+          "peak_ratio": 2600.101090705156,
+          "f_hz": 169.38667320006445,
+          "mod": 100.06353086496505,
+          "mod_raw": 100.0,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3289",
+          "cyc": 7.352732504751713,
+          "peak_ratio": 2830.6458943975767,
+          "f_hz": 169.32166863678577,
+          "mod": 100.06348209089931,
+          "mod_raw": 100.0,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3290",
+          "cyc": 7.35475895121877,
+          "peak_ratio": 2644.9970662640158,
+          "f_hz": 169.36833445755155,
+          "mod": 100.06351710318523,
+          "mod_raw": 100.0,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3291",
+          "cyc": 7.355325365188025,
+          "peak_ratio": 2686.234370955383,
+          "f_hz": 169.38137806526493,
+          "mod": 100.06352689123075,
+          "mod_raw": 100.0,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3292",
+          "cyc": 7.353909758353585,
+          "peak_ratio": 2705.572638162585,
+          "f_hz": 169.34877890417943,
+          "mod": 100.06350242992936,
+          "mod_raw": 100.0,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3293",
+          "cyc": 7.3550406255130865,
+          "peak_ratio": 2699.6620038378956,
+          "f_hz": 169.37482096600195,
+          "mod": 100.06352197062759,
+          "mod_raw": 100.0,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3294",
+          "cyc": 7.351130156060916,
+          "peak_ratio": 2741.7837714742527,
+          "f_hz": 169.2847691094484,
+          "mod": 100.06345441288032,
+          "mod_raw": 100.0,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3295",
+          "cyc": 7.355113197571569,
+          "peak_ratio": 2789.2906876868046,
+          "f_hz": 169.37649218442732,
+          "mod": 100.06352322473151,
+          "mod_raw": 100.0,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 7,
+        "R_observed": 0.5917992234462254,
+        "R_predicted": 0.6385620177812739,
+        "shift_std_raw": 63.74448995795636,
+        "reason": "⚠ 帧间位移 std=63.7 原始行，高 bin 判据可靠性下降"
+      }
+    },
+    {
+      "group": "07_phase/E2-2_negative_dyson_full",
+      "n_files": 10,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "IMG_3297",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 2199.323671642551,
+          "mod": 13.175464681150926,
+          "cyc": 47.75241934227798,
+          "peak_ratio": 32.760854669597734,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "周期性不足 peak_ratio=33 < 50.0"
+        },
+        {
+          "name": "IMG_3298",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 2199.196773425405,
+          "mod": 13.267475471067078,
+          "cyc": 47.74966408757988,
+          "peak_ratio": 30.510428483918634,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "周期性不足 peak_ratio=31 < 50.0"
+        },
+        {
+          "name": "IMG_3299",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 2200.26361547122,
+          "mod": 13.173217216809626,
+          "cyc": 47.77282770346807,
+          "peak_ratio": 33.54894447131066,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "周期性不足 peak_ratio=34 < 50.0"
+        },
+        {
+          "name": "IMG_3300",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 2197.927029604881,
+          "mod": 13.224921385511978,
+          "cyc": 47.72209500343065,
+          "peak_ratio": 30.861880310190525,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "周期性不足 peak_ratio=31 < 50.0"
+        },
+        {
+          "name": "IMG_3301",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 2198.612181267042,
+          "mod": 13.109807082706226,
+          "cyc": 47.73697123556802,
+          "peak_ratio": 33.605455140507566,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "周期性不足 peak_ratio=34 < 50.0"
+        },
+        {
+          "name": "IMG_3302",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 2196.8802063423213,
+          "mod": 13.280497415970695,
+          "cyc": 47.6993660417705,
+          "peak_ratio": 29.12690270840695,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "周期性不足 peak_ratio=29 < 50.0"
+        },
+        {
+          "name": "IMG_3303",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 2197.528109457862,
+          "mod": 13.216739635809644,
+          "cyc": 47.71343352154412,
+          "peak_ratio": 30.939905991055753,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "周期性不足 peak_ratio=31 < 50.0"
+        },
+        {
+          "name": "IMG_3304",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 2196.809236615486,
+          "mod": 13.239674984374387,
+          "cyc": 47.69782512435115,
+          "peak_ratio": 29.53923005575392,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "周期性不足 peak_ratio=30 < 50.0"
+        },
+        {
+          "name": "IMG_3305",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 2199.342614949978,
+          "mod": 13.205833753017851,
+          "cyc": 47.75283064543069,
+          "peak_ratio": 35.853299216526935,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "周期性不足 peak_ratio=36 < 50.0"
+        },
+        {
+          "name": "IMG_3306",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 2200.4418675102183,
+          "mod": 13.149847258590494,
+          "cyc": 47.77669796877946,
+          "peak_ratio": 29.401062175620957,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "周期性不足 peak_ratio=29 < 50.0"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "spatial",
+        "gate_passed": false,
+        "R_combined": 0.9991361769502591,
+        "R_lo": 0.3650306144333041,
+        "R_hi": 0.7,
+        "harmonic_bins": [
+          95,
+          190
+        ],
+        "control_R": 0.9999948943635719,
+        "reg_ok": true,
+        "low_power": false,
+        "shift_std_raw": 0.02075816482753743,
+        "f_hz": null,
+        "mod": null,
+        "n_valid": 0,
+        "note": "固定空间图样，非真频闪 —— 读数不产生",
+        "roi_bbox": [
+          0,
+          1512,
+          339,
+          1347
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "IMG_3297",
+          "cyc": 95.15814477201108,
+          "peak_ratio": 39.73023478415559,
+          "f_hz": 2191.3398653854374,
+          "mod": 38.520310098424346,
+          "mod_raw": 34.554928232411584,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "周期性不足 peak_ratio=40 < 50.0"
+        },
+        {
+          "name": "IMG_3298",
+          "cyc": 95.16021969570653,
+          "peak_ratio": 39.65070451119844,
+          "f_hz": 2191.3876475592324,
+          "mod": 38.735647876969644,
+          "mod_raw": 34.74793022874448,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "周期性不足 peak_ratio=40 < 50.0"
+        },
+        {
+          "name": "IMG_3299",
+          "cyc": 95.17328049247254,
+          "peak_ratio": 39.38053876333363,
+          "f_hz": 2191.688416817561,
+          "mod": 38.63642394384318,
+          "mod_raw": 34.65786407189618,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "周期性不足 peak_ratio=39 < 50.0"
+        },
+        {
+          "name": "IMG_3300",
+          "cyc": 95.08376257447199,
+          "peak_ratio": 39.75077024184654,
+          "f_hz": 2189.6269623529865,
+          "mod": 38.547628401278644,
+          "mod_raw": 34.58543781485025,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "周期性不足 peak_ratio=40 < 50.0"
+        },
+        {
+          "name": "IMG_3301",
+          "cyc": 95.13630597551769,
+          "peak_ratio": 40.03855142290537,
+          "f_hz": 2190.836952834098,
+          "mod": 38.68760453501809,
+          "mod_raw": 34.706770407813686,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "周期性不足 peak_ratio=40 < 50.0"
+        },
+        {
+          "name": "IMG_3302",
+          "cyc": 95.11842772120853,
+          "peak_ratio": 38.44687405436324,
+          "f_hz": 2190.425245234239,
+          "mod": 38.574350839272164,
+          "mod_raw": 34.60661423041405,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "周期性不足 peak_ratio=38 < 50.0"
+        },
+        {
+          "name": "IMG_3303",
+          "cyc": 95.12550597496879,
+          "peak_ratio": 39.6999936602576,
+          "f_hz": 2190.588246096428,
+          "mod": 38.620601195619585,
+          "mod_raw": 34.647534917270036,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "周期性不足 peak_ratio=40 < 50.0"
+        },
+        {
+          "name": "IMG_3304",
+          "cyc": 95.11628720364551,
+          "peak_ratio": 36.627729826596884,
+          "f_hz": 2190.375952538594,
+          "mod": 38.622014866549534,
+          "mod_raw": 34.649548653980936,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "周期性不足 peak_ratio=37 < 50.0"
+        },
+        {
+          "name": "IMG_3305",
+          "cyc": 95.16354230964512,
+          "peak_ratio": 41.22650534533575,
+          "f_hz": 2191.464162043603,
+          "mod": 38.63170106520389,
+          "mod_raw": 34.65441556787317,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "周期性不足 peak_ratio=41 < 50.0"
+        },
+        {
+          "name": "IMG_3306",
+          "cyc": 95.15531954035234,
+          "peak_ratio": 37.82702143893388,
+          "f_hz": 2191.2748048193916,
+          "mod": 38.62302014592746,
+          "mod_raw": 34.6472935873262,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "周期性不足 peak_ratio=38 < 50.0"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 95,
+        "R_observed": 0.9998427070472865,
+        "R_predicted": 1.0,
+        "shift_std_raw": 0.0,
+        "reason": "ok"
+      }
+    },
+    {
+      "group": "07_phase/E2-3_threshold/0",
+      "n_files": 5,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "0_IMG_3328",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 172.62626721304542,
+          "mod": 101.11496317420533,
+          "cyc": 3.74811675413515,
+          "peak_ratio": 1119.3060423526026,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=101% 超物理上限 100% —— 非时域纹波，读数无效"
+        },
+        {
+          "name": "0_IMG_3329",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 172.47935799314976,
+          "mod": 101.15568267613216,
+          "cyc": 3.7449270141418256,
+          "peak_ratio": 1050.4543676527742,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=101% 超物理上限 100% —— 非时域纹波，读数无效"
+        },
+        {
+          "name": "0_IMG_3330",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 172.53398439721707,
+          "mod": 101.06394835707559,
+          "cyc": 3.746113080107384,
+          "peak_ratio": 1019.7476259117842,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=101% 超物理上限 100% —— 非时域纹波，读数无效"
+        },
+        {
+          "name": "0_IMG_3331",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 172.69991050612032,
+          "mod": 101.03706917000582,
+          "cyc": 3.7497157208802463,
+          "peak_ratio": 1035.2437079741915,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=101% 超物理上限 100% —— 非时域纹波，读数无效"
+        },
+        {
+          "name": "0_IMG_3332",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 172.70758373594614,
+          "mod": 101.20200611748572,
+          "cyc": 3.749882324501658,
+          "peak_ratio": 1076.1188301889758,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=101% 超物理上限 100% —— 非时域纹波，读数无效"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "temporal",
+        "gate_passed": true,
+        "R_combined": 0.20380882927277727,
+        "R_lo": 0.45623124561296274,
+        "R_hi": 0.7740800992145451,
+        "harmonic_bins": [
+          7,
+          14,
+          21,
+          28
+        ],
+        "control_R": 0.6209716028423897,
+        "reg_ok": true,
+        "low_power": false,
+        "shift_std_raw": 109.3466547510752,
+        "f_hz": 169.3478247903805,
+        "mod": 100.07140747353385,
+        "n_valid": 5,
+        "note": "读数放行（相位随机 → 时域调制），5/5 帧有效",
+        "roi_bbox": [
+          0,
+          1512,
+          319,
+          1327
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "0_IMG_3328",
+          "cyc": 7.353868326305348,
+          "peak_ratio": 1922.90694458823,
+          "f_hz": 169.3478247903805,
+          "mod": 100.07140747353385,
+          "mod_raw": 100.0,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "0_IMG_3329",
+          "cyc": 7.3520599694565245,
+          "peak_ratio": 1897.3117618385547,
+          "f_hz": 169.30618122468084,
+          "mod": 100.07137234132551,
+          "mod_raw": 100.0,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "0_IMG_3330",
+          "cyc": 7.354635362647375,
+          "peak_ratio": 1911.9426364658243,
+          "f_hz": 169.36548841043646,
+          "mod": 100.07142237789813,
+          "mod_raw": 100.0,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "0_IMG_3331",
+          "cyc": 7.35340352951435,
+          "peak_ratio": 1888.35527949676,
+          "f_hz": 169.3371212637422,
+          "mod": 100.07139844277614,
+          "mod_raw": 100.0,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "0_IMG_3332",
+          "cyc": 7.354136793482633,
+          "peak_ratio": 1974.6286078760024,
+          "f_hz": 169.3540071600509,
+          "mod": 100.07141268997078,
+          "mod_raw": 100.0,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "inconclusive",
+        "gate_bin": 7,
+        "R_observed": 0.12591269525527013,
+        "R_predicted": 0.16667326232702992,
+        "shift_std_raw": 109.41005438258406,
+        "reason": "⚠ 帧间位移 std=109.4 原始行，高 bin 判据可靠性下降"
+      }
+    },
+    {
+      "group": "07_phase/E2-3_threshold/40",
+      "n_files": 5,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "40_IMG_3323",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 172.56783647712086,
+          "mod": 101.16967625887779,
+          "cyc": 3.746848087298921,
+          "peak_ratio": 936.8776326579259,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=101% 超物理上限 100% —— 非时域纹波，读数无效"
+        },
+        {
+          "name": "40_IMG_3324",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 172.52147320891382,
+          "mod": 101.17306422679368,
+          "cyc": 3.7458414331833634,
+          "peak_ratio": 1066.5267669873406,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=101% 超物理上限 100% —— 非时域纹波，读数无效"
+        },
+        {
+          "name": "40_IMG_3325",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 172.45740854700114,
+          "mod": 101.05221897896415,
+          "cyc": 3.7444504407432238,
+          "peak_ratio": 1116.0343043522196,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=101% 超物理上限 100% —— 非时域纹波，读数无效"
+        },
+        {
+          "name": "40_IMG_3326",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 172.51928071832356,
+          "mod": 101.11905219466156,
+          "cyc": 3.745793829126071,
+          "peak_ratio": 936.2038809075325,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=101% 超物理上限 100% —— 非时域纹波，读数无效"
+        },
+        {
+          "name": "40_IMG_3327",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 172.59817805229173,
+          "mod": 101.06106153867425,
+          "cyc": 3.7475068732883345,
+          "peak_ratio": 1059.7794634568083,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "Mod=101% 超物理上限 100% —— 非时域纹波，读数无效"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "temporal",
+        "gate_passed": true,
+        "R_combined": 0.2971831338269269,
+        "R_lo": 0.45623124561296274,
+        "R_hi": 0.7740800992145451,
+        "harmonic_bins": [
+          7,
+          14,
+          21,
+          28
+        ],
+        "control_R": 0.7891136612947816,
+        "reg_ok": true,
+        "low_power": false,
+        "shift_std_raw": 60.6498034790691,
+        "f_hz": 169.32847158291196,
+        "mod": 100.0713911453029,
+        "n_valid": 5,
+        "note": "读数放行（相位随机 → 时域调制），5/5 帧有效",
+        "roi_bbox": [
+          0,
+          1512,
+          283,
+          1291
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "40_IMG_3323",
+          "cyc": 7.3522528031481285,
+          "peak_ratio": 1867.4841515984563,
+          "f_hz": 169.31062187615439,
+          "mod": 100.07137608722759,
+          "mod_raw": 100.0,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "40_IMG_3324",
+          "cyc": 7.355202033068986,
+          "peak_ratio": 1886.8111777025472,
+          "f_hz": 169.3785379238374,
+          "mod": 100.07143338993149,
+          "mod_raw": 100.0,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "40_IMG_3325",
+          "cyc": 7.352794752613669,
+          "peak_ratio": 1919.2837098690406,
+          "f_hz": 169.32310210547908,
+          "mod": 100.0713866154256,
+          "mod_raw": 100.0,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "40_IMG_3326",
+          "cyc": 7.353027920238181,
+          "peak_ratio": 1830.892036144714,
+          "f_hz": 169.32847158291196,
+          "mod": 100.0713911453029,
+          "mod_raw": 100.0,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "40_IMG_3327",
+          "cyc": 7.355449132008211,
+          "peak_ratio": 1845.7198443614907,
+          "f_hz": 169.38422821716455,
+          "mod": 100.07143819203951,
+          "mod_raw": 100.0,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 7,
+        "R_observed": 0.6375559287889175,
+        "R_predicted": 0.6640966951714184,
+        "shift_std_raw": 60.71573107523288,
+        "reason": "⚠ 帧间位移 std=60.7 原始行，高 bin 判据可靠性下降"
+      }
+    },
+    {
+      "group": "07_phase/E2-3_threshold/60",
+      "n_files": 5,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "60_IMG_3318",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 171.42112132348333,
+          "mod": 19.578395856482164,
+          "cyc": 3.721950240934293,
+          "peak_ratio": 162.61395642537752,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        },
+        {
+          "name": "60_IMG_3319",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 173.1584351980236,
+          "mod": 25.076874145752228,
+          "cyc": 3.7596713557187518,
+          "peak_ratio": 146.0532149777815,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        },
+        {
+          "name": "60_IMG_3320",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 171.5531561874438,
+          "mod": 26.198623479299364,
+          "cyc": 3.724817024151759,
+          "peak_ratio": 161.95212395426776,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        },
+        {
+          "name": "60_IMG_3321",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 172.01286235194195,
+          "mod": 26.335632253743636,
+          "cyc": 3.734798311501316,
+          "peak_ratio": 165.1122117372606,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        },
+        {
+          "name": "60_IMG_3322",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 171.02967524759177,
+          "mod": 19.439149398340458,
+          "cyc": 3.713451038471791,
+          "peak_ratio": 158.0770496679914,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "temporal",
+        "gate_passed": true,
+        "R_combined": 0.1572251727471987,
+        "R_lo": 0.45623124561296274,
+        "R_hi": 0.7740800992145451,
+        "harmonic_bins": [
+          7,
+          14,
+          21,
+          28
+        ],
+        "control_R": 0.988145706267799,
+        "reg_ok": true,
+        "low_power": false,
+        "shift_std_raw": 53.20402551573034,
+        "f_hz": 169.22686350475234,
+        "mod": 40.23997227716803,
+        "n_valid": 5,
+        "note": "读数放行（相位随机 → 时域调制），5/5 帧有效",
+        "roi_bbox": [
+          0,
+          1512,
+          332,
+          1340
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "60_IMG_3318",
+          "cyc": 7.348881793014438,
+          "peak_ratio": 268.0033668996399,
+          "f_hz": 169.2329929048217,
+          "mod": 39.2503279818839,
+          "mod_raw": 39.22235827593807,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "60_IMG_3319",
+          "cyc": 7.348615626023008,
+          "peak_ratio": 260.97023592559987,
+          "f_hz": 169.22686350475234,
+          "mod": 42.730634296774156,
+          "mod_raw": 42.700186736635196,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "60_IMG_3320",
+          "cyc": 7.3484221608358515,
+          "peak_ratio": 276.5788665184557,
+          "f_hz": 169.22240831094632,
+          "mod": 40.23997227716803,
+          "mod_raw": 40.21130093869727,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "60_IMG_3321",
+          "cyc": 7.348788767818405,
+          "peak_ratio": 287.3655429779136,
+          "f_hz": 169.2308506833541,
+          "mod": 40.959711186443606,
+          "mod_raw": 40.93052411619345,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "60_IMG_3322",
+          "cyc": 7.348243894723505,
+          "peak_ratio": 270.7015363813694,
+          "f_hz": 169.21830312752175,
+          "mod": 38.69514482709993,
+          "mod_raw": 38.66757552931509,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 7,
+        "R_observed": 0.6905603302907608,
+        "R_predicted": 0.7344615342213768,
+        "shift_std_raw": 52.48390229394152,
+        "reason": "⚠ 帧间位移 std=52.5 原始行，高 bin 判据可靠性下降"
+      }
+    },
+    {
+      "group": "07_phase/E2-3_threshold/80",
+      "n_files": 5,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "80_IMG_3313",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 2199.8355563126,
+          "mod": 13.286432412879057,
+          "cyc": 47.763533546037195,
+          "peak_ratio": 19.257762845257346,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "周期性不足 peak_ratio=19 < 50.0"
+        },
+        {
+          "name": "80_IMG_3314",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 2199.378437786384,
+          "mod": 13.411597903768607,
+          "cyc": 47.75360844231806,
+          "peak_ratio": 17.968217693342908,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "周期性不足 peak_ratio=18 < 50.0"
+        },
+        {
+          "name": "80_IMG_3315",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 2198.2540975453976,
+          "mod": 13.334187198262333,
+          "cyc": 47.729196407216875,
+          "peak_ratio": 18.841659360126148,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "周期性不足 peak_ratio=19 < 50.0"
+        },
+        {
+          "name": "80_IMG_3316",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 2198.2726292753905,
+          "mod": 13.262322025519943,
+          "cyc": 47.72959877406864,
+          "peak_ratio": 20.231408584696407,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "周期性不足 peak_ratio=20 < 50.0"
+        },
+        {
+          "name": "80_IMG_3317",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 2201.3255740728086,
+          "mod": 13.376080658490707,
+          "cyc": 47.795885288452524,
+          "peak_ratio": 20.218451597134514,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "周期性不足 peak_ratio=20 < 50.0"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "spatial",
+        "gate_passed": false,
+        "R_combined": 0.9950574550012524,
+        "R_lo": 0.4810840593553484,
+        "R_hi": 0.7740800992145451,
+        "harmonic_bins": [
+          95,
+          190
+        ],
+        "control_R": 0.9999713705374891,
+        "reg_ok": true,
+        "low_power": false,
+        "shift_std_raw": 0.12106124373704741,
+        "f_hz": null,
+        "mod": null,
+        "n_valid": 0,
+        "note": "固定空间图样，非真频闪 —— 读数不产生",
+        "roi_bbox": [
+          0,
+          1512,
+          343,
+          1351
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "80_IMG_3313",
+          "cyc": 95.16538836701599,
+          "peak_ratio": 23.533899882435378,
+          "f_hz": 2191.5066737920224,
+          "mod": 38.219877942306695,
+          "mod_raw": 33.81273936153963,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "周期性不足 peak_ratio=24 < 50.0"
+        },
+        {
+          "name": "80_IMG_3314",
+          "cyc": 95.17072272905571,
+          "peak_ratio": 23.384104818933494,
+          "f_hz": 2191.6295156173023,
+          "mod": 38.2123702652039,
+          "mod_raw": 33.80562115128015,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "周期性不足 peak_ratio=23 < 50.0"
+        },
+        {
+          "name": "80_IMG_3315",
+          "cyc": 95.08388998641776,
+          "peak_ratio": 24.87068190973323,
+          "f_hz": 2189.629896446298,
+          "mod": 38.532910521123,
+          "mod_raw": 34.09701035410293,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "周期性不足 peak_ratio=25 < 50.0"
+        },
+        {
+          "name": "80_IMG_3316",
+          "cyc": 95.13674332107118,
+          "peak_ratio": 25.504437315736947,
+          "f_hz": 2190.847024202646,
+          "mod": 38.335797912599105,
+          "mod_raw": 33.91785784514622,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "周期性不足 peak_ratio=26 < 50.0"
+        },
+        {
+          "name": "80_IMG_3317",
+          "cyc": 95.1938534176669,
+          "peak_ratio": 25.46189994046757,
+          "f_hz": 2192.1621783776886,
+          "mod": 38.49465097144903,
+          "mod_raw": 34.053267922649226,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "周期性不足 peak_ratio=25 < 50.0"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 95,
+        "R_observed": 0.9989872806905254,
+        "R_predicted": 1.0,
+        "shift_std_raw": 0.0,
+        "reason": "ok"
+      }
+    },
+    {
+      "group": "07_phase/E2-3_threshold/Full",
+      "n_files": 5,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "Full_IMG_3307",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 2197.9043390841434,
+          "mod": 13.260464221434018,
+          "cyc": 47.72160233958343,
+          "peak_ratio": 27.297426034680246,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "周期性不足 peak_ratio=27 < 50.0"
+        },
+        {
+          "name": "Full_IMG_3308",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 2198.1216973150813,
+          "mod": 13.313396291599854,
+          "cyc": 47.72632169104818,
+          "peak_ratio": 29.74299048434599,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "周期性不足 peak_ratio=30 < 50.0"
+        },
+        {
+          "name": "Full_IMG_3309",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 2196.999999885289,
+          "mod": 13.520703772200832,
+          "cyc": 47.70196703750935,
+          "peak_ratio": 26.781820609978304,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "周期性不足 peak_ratio=27 < 50.0"
+        },
+        {
+          "name": "Full_IMG_3310",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 2198.0589270632017,
+          "mod": 13.308654770323924,
+          "cyc": 47.72495880325289,
+          "peak_ratio": 28.655161761494465,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "周期性不足 peak_ratio=29 < 50.0"
+        },
+        {
+          "name": "Full_IMG_3311",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 2197.9890706094566,
+          "mod": 13.320569205296984,
+          "cyc": 47.723442057575106,
+          "peak_ratio": 27.945120877705723,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "周期性不足 peak_ratio=28 < 50.0"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "spatial",
+        "gate_passed": false,
+        "R_combined": 0.9944398557160176,
+        "R_lo": 0.4810840593553484,
+        "R_hi": 0.7740800992145451,
+        "harmonic_bins": [
+          95,
+          190
+        ],
+        "control_R": 0.9999990910551089,
+        "reg_ok": true,
+        "low_power": false,
+        "shift_std_raw": 0.08508508754418406,
+        "f_hz": null,
+        "mod": null,
+        "n_valid": 0,
+        "note": "固定空间图样，非真频闪 —— 读数不产生",
+        "roi_bbox": [
+          0,
+          1512,
+          345,
+          1353
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "Full_IMG_3307",
+          "cyc": 95.07754953464465,
+          "peak_ratio": 34.42897905134388,
+          "f_hz": 2189.4838859837328,
+          "mod": 38.54654136003569,
+          "mod_raw": 34.10964258332754,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "周期性不足 peak_ratio=34 < 50.0"
+        },
+        {
+          "name": "Full_IMG_3308",
+          "cyc": 95.18099973835254,
+          "peak_ratio": 36.08889015559002,
+          "f_hz": 2191.866178702979,
+          "mod": 38.15716500841478,
+          "mod_raw": 33.755866051693026,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "周期性不足 peak_ratio=36 < 50.0"
+        },
+        {
+          "name": "Full_IMG_3309",
+          "cyc": 95.08000409306179,
+          "peak_ratio": 35.464909369392636,
+          "f_hz": 2189.5404105379293,
+          "mod": 38.44598350255904,
+          "mod_raw": 34.020439133140805,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "周期性不足 peak_ratio=35 < 50.0"
+        },
+        {
+          "name": "Full_IMG_3310",
+          "cyc": 95.11945286527391,
+          "peak_ratio": 35.66998711180843,
+          "f_hz": 2190.4488526623113,
+          "mod": 38.27417377858969,
+          "mod_raw": 33.86488108351112,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "周期性不足 peak_ratio=36 < 50.0"
+        },
+        {
+          "name": "Full_IMG_3311",
+          "cyc": 95.11731448955705,
+          "peak_ratio": 36.95281476454798,
+          "f_hz": 2190.3996092899574,
+          "mod": 38.12465046272266,
+          "mod_raw": 33.73277366309761,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "周期性不足 peak_ratio=37 < 50.0"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 95,
+        "R_observed": 0.9995771322381044,
+        "R_predicted": 1.0,
+        "shift_std_raw": 0.0,
+        "reason": "ok"
+      }
+    },
+    {
+      "group": "08_falsepositive/cloth",
+      "n_files": 5,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "IMG_3343",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 167.74722498139533,
+          "mod": 12.116818375930903,
+          "cyc": 3.642181427908049,
+          "peak_ratio": 108.9353706441064,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3344",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 167.39027777026325,
+          "mod": 12.048048736816996,
+          "cyc": 3.6344312758368424,
+          "peak_ratio": 105.30001742569847,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3345",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 167.0017958241979,
+          "mod": 12.074861879811063,
+          "cyc": 3.6259964315096487,
+          "peak_ratio": 122.08092944658146,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3346",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 168.01477086043602,
+          "mod": 12.109701670842075,
+          "cyc": 3.647990469648462,
+          "peak_ratio": 104.60452886340232,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3347",
+          "crashed": false,
+          "valid": true,
+          "f_hz": 167.75563436731616,
+          "mod": 12.067416895298178,
+          "cyc": 3.6423640151861654,
+          "peak_ratio": 105.10787057968047,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "ok"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "spatial",
+        "gate_passed": false,
+        "R_combined": 0.9999899583907836,
+        "R_lo": 0.45623124561296274,
+        "R_hi": 0.7740800992145451,
+        "harmonic_bins": [
+          4,
+          8,
+          12,
+          16
+        ],
+        "control_R": 0.9999990347500568,
+        "reg_ok": true,
+        "low_power": false,
+        "shift_std_raw": 0.023890288785064696,
+        "f_hz": null,
+        "mod": null,
+        "n_valid": 0,
+        "note": "固定空间图样，非真频闪 —— 读数不产生",
+        "roi_bbox": [
+          0,
+          1512,
+          374,
+          1382
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "IMG_3343",
+          "cyc": 3.927521545666367,
+          "peak_ratio": 195.39767020426694,
+          "f_hz": 90.44453899137372,
+          "mod": 35.39802721340411,
+          "mod_raw": 34.27797143268718,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3344",
+          "cyc": 3.9318271605585213,
+          "peak_ratio": 195.6077299032916,
+          "f_hz": 90.54369041536145,
+          "mod": 35.3988178893666,
+          "mod_raw": 34.27630353890197,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3345",
+          "cyc": 3.926458955617091,
+          "peak_ratio": 216.06296284507326,
+          "f_hz": 90.42006924218812,
+          "mod": 35.47307880939363,
+          "mod_raw": 34.351249709291885,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3346",
+          "cyc": 3.947182722362951,
+          "peak_ratio": 203.11491835037964,
+          "f_hz": 90.89730444197008,
+          "mod": 35.47218406243183,
+          "mod_raw": 34.33862530531282,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        },
+        {
+          "name": "IMG_3347",
+          "cyc": 3.9615112855440024,
+          "peak_ratio": 197.76530945630373,
+          "f_hz": 91.22726833300177,
+          "mod": 35.466339242552735,
+          "mod_raw": 34.32480429383711,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": true,
+          "reason": "ok"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 4,
+        "R_observed": 0.9999988629190792,
+        "R_predicted": 1.0,
+        "shift_std_raw": 0.0,
+        "reason": "ok"
+      }
+    },
+    {
+      "group": "08_falsepositive/kindle",
+      "n_files": 5,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "IMG_3360",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 102.36338250353332,
+          "cyc": 3.0,
+          "peak_ratio": 4249.896015570468,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3361",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 102.36014638791981,
+          "cyc": 3.0,
+          "peak_ratio": 4039.1502858317717,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3362",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 102.37428943211043,
+          "cyc": 3.0,
+          "peak_ratio": 3876.4835037724624,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3363",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 102.4001481609027,
+          "cyc": 3.0,
+          "peak_ratio": 4248.923611910815,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3364",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 102.34254524143654,
+          "cyc": 3.0,
+          "peak_ratio": 3858.5219755502053,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "spatial",
+        "gate_passed": false,
+        "R_combined": 0.9999979843154615,
+        "R_lo": 0.45623124561296274,
+        "R_hi": 0.7740800992145451,
+        "harmonic_bins": [
+          3,
+          6,
+          9,
+          12
+        ],
+        "control_R": 0.9999997659056677,
+        "reg_ok": true,
+        "low_power": false,
+        "shift_std_raw": 0.09991853021781731,
+        "f_hz": null,
+        "mod": null,
+        "n_valid": 0,
+        "note": "固定空间图样，非真频闪 —— 读数不产生",
+        "roi_bbox": [
+          0,
+          1512,
+          138,
+          1146
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "IMG_3360",
+          "cyc": 2.6231977863498672,
+          "peak_ratio": 10246.33055379914,
+          "f_hz": 60.40804912487168,
+          "mod": 100.48836674267284,
+          "mod_raw": 99.06240600585255,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "帧内周期数 2.62 < 3.0"
+        },
+        {
+          "name": "IMG_3361",
+          "cyc": 2.62300116450311,
+          "peak_ratio": 9689.007413137875,
+          "f_hz": 60.40352123824424,
+          "mod": 100.47208020090034,
+          "mod_raw": 99.04656338449485,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "帧内周期数 2.62 < 3.0"
+        },
+        {
+          "name": "IMG_3362",
+          "cyc": 2.6230175080562734,
+          "peak_ratio": 9193.205018747654,
+          "f_hz": 60.40389760413152,
+          "mod": 100.47108598291878,
+          "mod_raw": 99.04556558434749,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "帧内周期数 2.62 < 3.0"
+        },
+        {
+          "name": "IMG_3363",
+          "cyc": 2.6230583530455123,
+          "peak_ratio": 10179.589885499703,
+          "f_hz": 60.404838198900734,
+          "mod": 100.49056941585434,
+          "mod_raw": 99.06472836442892,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "帧内周期数 2.62 < 3.0"
+        },
+        {
+          "name": "IMG_3364",
+          "cyc": 2.6230948398590495,
+          "peak_ratio": 9110.44867038306,
+          "f_hz": 60.40567843185458,
+          "mod": 100.49090118549748,
+          "mod_raw": 99.06501592888681,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "帧内周期数 2.62 < 3.0"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 3,
+        "R_observed": 0.9999998108348678,
+        "R_predicted": 1.0,
+        "shift_std_raw": 0.0,
+        "reason": "ok"
+      }
+    },
+    {
+      "group": "08_falsepositive/microFiberCloth",
+      "n_files": 5,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "IMG_3355",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 134.34839967915275,
+          "mod": 14.29945253873255,
+          "cyc": 2.917015445321662,
+          "peak_ratio": 286.3222773399831,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "帧内周期数 2.92 < 3.0"
+        },
+        {
+          "name": "IMG_3356",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 134.4830961851842,
+          "mod": 14.384398813805458,
+          "cyc": 2.9199400189634983,
+          "peak_ratio": 250.97906345525317,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "帧内周期数 2.92 < 3.0"
+        },
+        {
+          "name": "IMG_3357",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 134.5325158897587,
+          "mod": 14.385283230325669,
+          "cyc": 2.9210130354035257,
+          "peak_ratio": 255.52505629624918,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "帧内周期数 2.92 < 3.0"
+        },
+        {
+          "name": "IMG_3358",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 134.22378064852376,
+          "mod": 14.26861985652652,
+          "cyc": 2.9143096770505554,
+          "peak_ratio": 298.57065257384187,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "帧内周期数 2.91 < 3.0"
+        },
+        {
+          "name": "IMG_3359",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 134.4705938324907,
+          "mod": 14.19516961483775,
+          "cyc": 2.919668563881064,
+          "peak_ratio": 231.97536646673404,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "帧内周期数 2.92 < 3.0"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "spatial",
+        "gate_passed": false,
+        "R_combined": 0.9999994249648136,
+        "R_lo": 0.45623124561296274,
+        "R_hi": 0.7740800992145451,
+        "harmonic_bins": [
+          3,
+          6,
+          9,
+          12
+        ],
+        "control_R": 0.9999999426231028,
+        "reg_ok": true,
+        "low_power": false,
+        "shift_std_raw": 0.005532618330595905,
+        "f_hz": null,
+        "mod": null,
+        "n_valid": 0,
+        "note": "固定空间图样，非真频闪 —— 读数不产生",
+        "roi_bbox": [
+          0,
+          1512,
+          641,
+          1649
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "IMG_3355",
+          "cyc": 3.0,
+          "peak_ratio": 686.675347568769,
+          "f_hz": 69.08520139717912,
+          "mod": 95.95133341175018,
+          "mod_raw": 94.17284365510137,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3356",
+          "cyc": 3.0,
+          "peak_ratio": 632.1487420177439,
+          "f_hz": 69.08520139717912,
+          "mod": 95.9325485521978,
+          "mod_raw": 94.15440697914484,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3357",
+          "cyc": 3.0,
+          "peak_ratio": 645.3838789600715,
+          "f_hz": 69.08520139717912,
+          "mod": 95.88147249902448,
+          "mod_raw": 94.10427763754028,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3358",
+          "cyc": 3.0,
+          "peak_ratio": 680.7396267936606,
+          "f_hz": 69.08520139717912,
+          "mod": 95.89706218915221,
+          "mod_raw": 94.1195783675961,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3359",
+          "cyc": 3.0,
+          "peak_ratio": 604.3423222046324,
+          "f_hz": 69.08520139717912,
+          "mod": 95.8814070970734,
+          "mod_raw": 94.10421344783605,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 3,
+        "R_observed": 0.999999818685413,
+        "R_predicted": 1.0,
+        "shift_std_raw": 0.0,
+        "reason": "ok"
+      }
+    },
+    {
+      "group": "08_falsepositive/paper",
+      "n_files": 5,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "IMG_3333",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 12.652709346146233,
+          "cyc": 3.0,
+          "peak_ratio": 49.60318993971756,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3334",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 12.67707275706659,
+          "cyc": 3.0,
+          "peak_ratio": 50.235207908024044,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3335",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 12.648495093761793,
+          "cyc": 3.0,
+          "peak_ratio": 50.01102964536823,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3336",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 12.678043437038653,
+          "cyc": 3.0,
+          "peak_ratio": 47.96117818380028,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3337",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 12.657620928554296,
+          "cyc": 3.0,
+          "peak_ratio": 49.664210464633214,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "spatial",
+        "gate_passed": false,
+        "R_combined": 0.9999832086240296,
+        "R_lo": 0.45623124561296274,
+        "R_hi": 0.7740800992145451,
+        "harmonic_bins": [
+          3,
+          6,
+          9,
+          12
+        ],
+        "control_R": 0.9999965695949462,
+        "reg_ok": true,
+        "low_power": false,
+        "shift_std_raw": 0.029183946109205588,
+        "f_hz": null,
+        "mod": null,
+        "n_valid": 0,
+        "note": "固定空间图样，非真频闪 —— 读数不产生",
+        "roi_bbox": [
+          0,
+          1512,
+          344,
+          1352
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "IMG_3333",
+          "cyc": 3.0,
+          "peak_ratio": 70.74206549626876,
+          "f_hz": 69.08520139717912,
+          "mod": 36.2937393607227,
+          "mod_raw": 35.62102287635102,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3334",
+          "cyc": 3.0,
+          "peak_ratio": 68.4937100759204,
+          "f_hz": 69.08520139717912,
+          "mod": 36.312390517589016,
+          "mod_raw": 35.63932832784508,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3335",
+          "cyc": 3.0,
+          "peak_ratio": 70.38876708607663,
+          "f_hz": 69.08520139717912,
+          "mod": 36.32930756815724,
+          "mod_raw": 35.655931815275835,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3336",
+          "cyc": 3.0,
+          "peak_ratio": 72.74782892394335,
+          "f_hz": 69.08520139717912,
+          "mod": 36.317358138883186,
+          "mod_raw": 35.64420387263262,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3337",
+          "cyc": 3.0,
+          "peak_ratio": 72.8927172991978,
+          "f_hz": 69.08520139717912,
+          "mod": 36.32456634345692,
+          "mod_raw": 35.65127847074626,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 3,
+        "R_observed": 0.9999602895719969,
+        "R_predicted": 1.0,
+        "shift_std_raw": 0.0,
+        "reason": "ok"
+      }
+    },
+    {
+      "group": "08_falsepositive/wood",
+      "n_files": 5,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "IMG_3338",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 94.0510326433456,
+          "cyc": 3.0,
+          "peak_ratio": 203.21644916377124,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3339",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 94.1138809572881,
+          "cyc": 3.0,
+          "peak_ratio": 188.27090621456753,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3340",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 94.08070255336146,
+          "cyc": 3.0,
+          "peak_ratio": 195.1889666022853,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3341",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 94.09280561510742,
+          "cyc": 3.0,
+          "peak_ratio": 193.8743554595638,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3342",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 94.08000296885105,
+          "cyc": 3.0,
+          "peak_ratio": 196.2816163840893,
+          "sat": 0.0,
+          "roi_raw_rows": 1512,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "spatial",
+        "gate_passed": false,
+        "R_combined": 0.9999995690799378,
+        "R_lo": 0.45623124561296274,
+        "R_hi": 0.7740800992145451,
+        "harmonic_bins": [
+          3,
+          6,
+          9,
+          12
+        ],
+        "control_R": 0.9999999783305616,
+        "reg_ok": true,
+        "low_power": false,
+        "shift_std_raw": 0.038285128144919627,
+        "f_hz": null,
+        "mod": null,
+        "n_valid": 0,
+        "note": "固定空间图样，非真频闪 —— 读数不产生",
+        "roi_bbox": [
+          0,
+          1512,
+          0,
+          999
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "IMG_3338",
+          "cyc": 3.0,
+          "peak_ratio": 1034.0565982573978,
+          "f_hz": 69.08520139717912,
+          "mod": 98.03190467902724,
+          "mod_raw": 96.21485084457711,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3339",
+          "cyc": 3.0,
+          "peak_ratio": 961.4327207268086,
+          "f_hz": 69.08520139717912,
+          "mod": 98.08643015887006,
+          "mod_raw": 96.26836567658495,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3340",
+          "cyc": 3.0,
+          "peak_ratio": 971.233697993664,
+          "f_hz": 69.08520139717912,
+          "mod": 98.08228518900526,
+          "mod_raw": 96.26429753510996,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3341",
+          "cyc": 3.0,
+          "peak_ratio": 959.7098572391911,
+          "f_hz": 69.08520139717912,
+          "mod": 98.05070898306386,
+          "mod_raw": 96.23330660460793,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3342",
+          "cyc": 3.0,
+          "peak_ratio": 970.9325655452045,
+          "f_hz": 69.08520139717912,
+          "mod": 98.0535178315868,
+          "mod_raw": 96.23606339019284,
+          "sat": 0.0,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 3,
+        "R_observed": 0.9999999825295249,
+        "R_predicted": 1.0,
+        "shift_std_raw": 0.0,
+        "reason": "ok"
+      }
+    },
+    {
+      "group": "09_saturation",
+      "n_files": 3,
+      "config_fail": [],
+      "B_pristine": [
+        {
+          "name": "IMG_3373",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 7.568823073243396,
+          "cyc": 3.0,
+          "peak_ratio": 175.50282262077786,
+          "sat": 7.273163895187705,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 7.3% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3374",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 6.185850385432916,
+          "cyc": 3.0,
+          "peak_ratio": 246.11469550264155,
+          "sat": 7.273163895187705,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 7.3% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3375",
+          "crashed": false,
+          "valid": false,
+          "f_hz": 138.17040279435824,
+          "mod": 6.594516880732828,
+          "cyc": 3.0,
+          "peak_ratio": 128.27485572807717,
+          "sat": 7.273163895187705,
+          "roi_raw_rows": 1512,
+          "reason": "饱和率 7.3% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        }
+      ],
+      "status": "ok",
+      "C_fixed": {
+        "gate_verdict": "spatial",
+        "gate_passed": false,
+        "R_combined": 0.9695538739307397,
+        "R_lo": 0.5715323385020084,
+        "R_hi": 0.85,
+        "harmonic_bins": [
+          3,
+          6,
+          9,
+          12
+        ],
+        "control_R": 0.9972399773086618,
+        "reg_ok": true,
+        "low_power": true,
+        "shift_std_raw": 14.087362319026202,
+        "f_hz": null,
+        "mod": null,
+        "n_valid": 0,
+        "note": "固定空间图样，非真频闪 —— 读数不产生",
+        "roi_bbox": [
+          0,
+          1512,
+          532,
+          1540
+        ],
+        "roi_raw_rows": 3024
+      },
+      "C_per_frame": [
+        {
+          "name": "IMG_3373",
+          "cyc": 3.0,
+          "peak_ratio": 1706.7220734887576,
+          "f_hz": 69.08520139717912,
+          "mod": 30.25734987911454,
+          "mod_raw": 30.25375608766091,
+          "sat": 3.6365819475938523,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "饱和率 3.6% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3374",
+          "cyc": 3.0,
+          "peak_ratio": 1619.1558565380546,
+          "f_hz": 69.08520139717912,
+          "mod": 27.118594083860238,
+          "mod_raw": 27.11537309550394,
+          "sat": 3.6365819475938523,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "饱和率 3.6% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        },
+        {
+          "name": "IMG_3375",
+          "cyc": 3.0,
+          "peak_ratio": 1119.4943116541313,
+          "f_hz": 69.08520139717912,
+          "mod": 31.51021910157534,
+          "mod_raw": 31.506476501626512,
+          "sat": 3.6365819475938523,
+          "roi_raw_rows": 3024,
+          "valid": false,
+          "reason": "饱和率 3.6% —— 削顶低估 Mod，请降 ISO/缩快门; 主峰落在边界 bin=3 且非局部极大（单调衰减谱=空间包络残差）"
+        }
+      ],
+      "B_phase_ratio_criterion": {
+        "overall": "spatial",
+        "gate_bin": 3,
+        "R_observed": 0.9944228432985696,
+        "R_predicted": 1.0,
+        "shift_std_raw": 0.0,
+        "reason": "ok"
+      }
+    }
+  ]
+}

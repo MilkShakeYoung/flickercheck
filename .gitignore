@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# 原始采集数据（体积大，不入库；用外部存储/网盘同步）
+data/captures/**/*.DNG
+data/captures/**/*.dng
+
+# 生成的图（可由 scripts/ 重新生成）
+results/figures/**/*.png
+
+# 分析中间产物保留：results/figures/**/*.json 是逐帧全字段结果，体积小且是结论依据，
+# 不排除。报告 results/calibration/*.md 同样保留。

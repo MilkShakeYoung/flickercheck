@@ -24,6 +24,8 @@ from .preprocess import Preprocessed
 from .spectrum import Spectrum, noise_floor_percent
 
 SAT_WARN_FRACTION = 0.02    # 饱和率超此值告警（v1 完全没有这条）
+MOD_SENTINEL_PCT = 100.5    # A1 哨兵阈值。B 夹 0 后 michelson 已在 [0,100%]，
+                            # 此阈值只用于兜住真正的异常（如 A+B 近零导致的数值爆炸）。
 
 
 @dataclass
@@ -84,15 +86,31 @@ def measure(pre: Preprocessed, spec: Spectrum, t_row_us: float,
     warnings = []
 
     if not pre.valid:
-        return Measurement(*[np.nan] * 8, "—", "—", [pre.reason], False, pre.reason)
+        # A0 修复：此处原先只传 13 个参数给 14 字段的 Measurement，
+        # 任何 ROI 提取失败的帧都会抛 TypeError 而不是返回 invalid 读数。
+        return Measurement(
+            f_hz=np.nan, mod_percent=np.nan, mod_raw_percent=np.nan, sinc_gain=np.nan,
+            period_raw_rows=np.nan, cycles_in_frame=np.nan, peak_ratio=np.nan,
+            noise_floor_percent=np.nan, sat_fraction=pre.sat_fraction,
+            verdict_ieee1789="—", verdict_gbt9473="—",
+            warnings=[pre.reason], valid=False, reason=pre.reason,
+        )
 
     # 频率：行采样率 × (周期数/行数)。注意 period 用原始行口径。
     f_hz = 1.0 / (spec.period_raw_rows * t_row_us * 1e-6) if spec.period_raw_rows > 0 else np.nan
 
     # ── BUG-1 修复：标准 Michelson，取自【原始剖面】而非去趋势后 ──
+    # A1 修复：先把 B 夹到 ≥0 再算。
+    #   根因——深度 PWM 的暗相位坐在 0 DN 上，减黑电平后读噪声使 1 分位略为负，
+    #   于是 (A−B)/(A+B) 超过 100%，把**质量最高**的真 PWM 帧判死。
+    #   实测：E2-1(10帧) 100.64–100.75%、E2-3/0(5帧) 100.93–101.10%、
+    #        E2-3/40(5帧) 100.99–101.14%、BACCHUS(2帧) 最高 102.90%，
+    #        共 22 帧，h/med 高达 961–1561，全部是最干净的方波。
+    #   夹 0 后 michelson 天然落在 [0,100%]，哨兵 100.5% 得以留给真正的异常。
     s = pre.profile
     A = float(np.percentile(s, 99))
-    B = float(np.percentile(s, 1))
+    B_raw = float(np.percentile(s, 1))
+    B = max(B_raw, 0.0)
     mod_raw = (A - B) / (A + B) * 100 if (A + B) > 0 else np.nan
 
     g = _sinc_gain(f_hz, exposure_s) if np.isfinite(f_hz) else np.nan
@@ -101,8 +119,11 @@ def measure(pre: Preprocessed, spec: Spectrum, t_row_us: float,
     floor = noise_floor_percent(pre.ac, pre.dc)
 
     # ── 哨兵 ──
-    if np.isfinite(mod_raw) and mod_raw > 100.0:
-        warnings.append(f"⛔ Mod={mod_raw:.0f}% 超物理上限 100% —— 非时域纹波，读数无效")
+    if np.isfinite(mod_raw) and mod_raw > MOD_SENTINEL_PCT:
+        warnings.append(f"⛔ Mod={mod_raw:.1f}% 超物理上限 —— 非时域纹波，读数无效")
+    if B_raw < 0:
+        warnings.append(f"1 分位为负（{B_raw:.1f} DN），已夹至 0 —— 暗相位触及 0 DN，"
+                        "符合深度 PWM 预期；若同时 h/med 低则应怀疑黑电平标定")
     if pre.sat_fraction > SAT_WARN_FRACTION:
         warnings.append(f"⛔ 饱和率 {pre.sat_fraction*100:.1f}% —— 削顶低估 Mod，请降 ISO/缩快门")
     if not spec.valid:
@@ -114,7 +135,7 @@ def measure(pre: Preprocessed, spec: Spectrum, t_row_us: float,
     if pre.dc < 20:
         warnings.append(f"画面过暗（DC={pre.dc:.1f} DN），请对准更亮的均匀发光面")
 
-    valid = spec.valid and np.isfinite(mod) and mod_raw <= 100.0
+    valid = spec.valid and np.isfinite(mod) and mod_raw <= MOD_SENTINEL_PCT
     reason = "ok" if valid else "; ".join(w.lstrip("⛔ ") for w in warnings) or "未通过有效性门"
 
     return Measurement(

@@ -18,7 +18,7 @@ import numpy as np
 
 SAT_RAW = 3550          # 绿通道饱和判据（已减黑电平；白电平4095-黑电平528=3567）
 BRIGHT_PCTL = 85        # 亮区阈值百分位
-ROI_FRAC = 0.5          # 中心 ROI 占画幅比例
+ROI_FRAC = 0.5          # 【仅列方向】的 ROI 占画幅比例；行方向恒为全高（见 extract_roi）
 MIN_CYCLES_IN_ROI = 1.5 # 高通截止：保留 ROI 内至少这么多周期的成分
 
 
@@ -51,10 +51,19 @@ def bayer_bin_green(green_or_bayer: np.ndarray, colors: np.ndarray | None = None
 
 
 def extract_roi(gb: np.ndarray, frac: float = ROI_FRAC) -> tuple[np.ndarray, tuple]:
-    """以亮区质心为中心取矩形 ROI，饱和像素置 NaN。
+    """行方向取满全高，只在列方向以亮区质心为中心裁剪。饱和像素置 NaN。
 
-    注意用【画幅比例】而非亮区 bbox 比例：亮区 bbox 的 50% 可能只容 1.7 个周期，
-    基频会被最低 bin 截断（WP3 实测教训）。
+    ── A3 修复：ROI 绝不能沿卷帘方向裁剪 ──
+    行方向 = 卷帘读出方向 = **时间轴**。沿它裁剪就是在扔时间采样：
+    裁到画幅 50% 时，100 Hz 市电条纹（周期 ≈697 原始行 @ t_row 14.36μs）
+    在 1512 行 ROI 内只剩 2.17 个周期，被 FMIN_BIN=3 的地板卡死，
+    主峰只能落在残余基线上 —— 规范口径对市电频段结构性失明。
+
+    改为全高后同一条纹有 3024/697 ≈ 4.34 个周期，周期数直接翻倍，
+    Dyson 172 Hz（周期 ≈405 行）则从 3.7 升到 7.5 个周期。
+
+    列方向裁剪保留：它只为避开暗背景、提高每行的信噪比，
+    **不损失任何时间信息**（同一行的所有列是同一时刻曝光的）。
     """
     m = np.isfinite(gb) & (gb < SAT_RAW)
     if m.sum() < 1000:
@@ -63,9 +72,9 @@ def extract_roi(gb: np.ndarray, frac: float = ROI_FRAC) -> tuple[np.ndarray, tup
     ys, xs = np.where((gb >= thr) & m)
     if len(ys) < 500:
         return None, None
-    cy, cx = int(ys.mean()), int(xs.mean())
-    hy, hx = int(gb.shape[0] * frac / 2), int(gb.shape[1] * frac / 2)
-    y0, y1 = max(cy - hy, 0), min(cy + hy, gb.shape[0])
+    cx = int(xs.mean())
+    hx = int(gb.shape[1] * frac / 2)
+    y0, y1 = 0, gb.shape[0]                       # ← 行方向全高，不裁
     x0, x1 = max(cx - hx, 0), min(cx + hx, gb.shape[1])
     roi = gb[y0:y1, x0:x1].astype(float).copy()
     roi[roi >= SAT_RAW] = np.nan
@@ -84,9 +93,24 @@ def highpass_detrend(s: np.ndarray, min_cycles: float = MIN_CYCLES_IN_ROI) -> np
     return np.fft.irfft(F, n=n)
 
 
-def preprocess(green: np.ndarray, colors: np.ndarray | None = None) -> Preprocessed:
-    gb = bayer_bin_green(green, colors)
-    roi, bbox = extract_roi(gb)
+def preprocess(green: np.ndarray, colors: np.ndarray | None = None,
+               roi_bbox: tuple | None = None, pre_binned: bool = False) -> Preprocessed:
+    """roi_bbox 显式给定时跳过质心定位，直接用该绝对 ROI。
+
+    相位判别器硬性要求各帧同一绝对 ROI（见 phase.py 顶部），
+    逐帧质心会引入伪位移，故 pipeline 统一传入组级共享 ROI。
+
+    pre_binned=True 表示 green 已是 2×2 binned 绿图，跳过 bayer_bin_green。
+    （否则会二次 binning：行数减半 → 周期数减半 → 恰好抵消 A3 的收益。）
+    """
+    gb = green if pre_binned else bayer_bin_green(green, colors)
+    if roi_bbox is not None:
+        y0, y1, x0, x1 = roi_bbox
+        roi = gb[y0:y1, x0:x1].astype(float).copy()
+        roi[roi >= SAT_RAW] = np.nan
+        bbox = roi_bbox
+    else:
+        roi, bbox = extract_roi(gb)
     if roi is None:
         return Preprocessed(None, None, 0, 0, np.nan, np.nan, None, False, "ROI 提取失败：亮区不足")
 
